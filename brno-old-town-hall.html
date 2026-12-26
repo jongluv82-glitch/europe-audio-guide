@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>브르노 구시청사 (용과 삐뚤어진 첨탑) · 브르노 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="브르노 구시청사(용과 삐뚤어진 첨탑) 오디오 가이드. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="브르노 구시청사">
+<link rel="icon" type="image/png" href="images/cover-old-town-hall-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon-old-town-hall.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-old-town-hall-512.png" alt="브르노 구시청사">
+    <div>
+      <p class="eyebrow">BRNO · 체코</p>
+      <h1>브르노 구시청사 (용과 삐뚤어진 첨탑)</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 6분 29초</p>
+    </div>
+  </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/brno-old-town-hall.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fbrno-old-town-hall.html;end">Chrome으로 열기</a>
+  </div>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">6:29</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="388.5" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <p class="mp3-row"><a href="audio/brno-old-town-hall.mp3" download="브르노_구시청사_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>자, 여러분. 이번에 도착한 곳은 브르노 구시청사예요.</p>
+<p>브르노에서 가장 오래된 비종교적 건축물로 알려진 곳이에요.</p>
+<p>쉽게 말하면 성당이나 수도원을 제외한 일반 건축물 가운데 가장 오래된 건물이라는 뜻이에요.</p>
+<p>이 건물의 역사는 13세기까지 거슬러 올라가요.</p>
+<p>우리나라로 치면 고려시대에 해당하는 시기예요.</p>
+<p>고려시대에 지어진 시청 건물이 지금까지 남아 있다고 생각해 보세요. 얼마나 오래된 건물인지 조금 실감이 나시죠?</p>
+<p>이곳에서는 도시의 중요한 행정 업무가 이루어졌어요.</p>
+<p>세금을 걷고, 도시의 질서를 관리하고, 여러 가지 중요한 결정을 내렸던 곳이에요.</p>
+<p>1935년까지 시청 업무를 담당했으니 정말 오랫동안 사용된 건물이죠.</p>
+<p>수백 년 동안 수많은 공무원들이 이곳으로 출근했을 거예요.</p>
+<p>아마 월요일 아침에 출근하기 싫었던 마음만큼은 중세시대 공무원이나 지금의 직장인이나 비슷하지 않았을까요?</p>
+<p>그런데 이 건물에는 브르노에서 가장 재미있는 전설 세 가지가 숨어 있어요.</p>
+<p>먼저 입구 위쪽을 바라봐 주세요.</p>
+<p>고딕 양식으로 정교하게 장식된 돌 조각들이 보이시죠?</p>
+<p>그중 가운데에 있는 첨탑을 자세히 살펴보세요.</p>
+<p>뭔가 이상하지 않나요?</p>
+<p>다른 첨탑들과 달리 가운데 첨탑이 심하게 휘어져 있어요.</p>
+<p>오래돼서 변형된 것도 아니고, 지진 때문에 기울어진 것도 아니에요.</p>
+<p>처음부터 저렇게 만들어졌어요.</p>
+<p>이 작품을 만든 사람은 안톤 필그람이라는 유명한 건축가이자 석공이었어요.</p>
+<p>전설에 따르면 당시 시의원들이 필그람에게 약속한 공사비를 제대로 지급하지 않았다고 해요.</p>
+<p>화가 난 필그람은 시청사 입구의 첨탑을 일부러 삐뚤어지게 만들었다는 거예요.</p>
+<p>약속을 지키지 않는 시의원들의 삐뚤어진 마음을 건축물에 표현했다는 이야기죠.</p>
+<p>요즘 같으면 공사대금 지급 요청서를 보내거나 소송을 했겠지만, 이분은 돌에다가 불만사항을 남긴 셈이에요.</p>
+<p>그것도 500년 넘게 지워지지 않는 불만사항이요.</p>
+<p>그런데 역사적인 자료를 보면 실제로 필그람은 공사대금을 지급받았다고 해요.</p>
+<p>휘어진 첨탑은 후기 고딕 건축에서 나타나는 독특한 예술적 표현으로도 해석돼요.</p>
+<p>그러니까 공사비를 받지 못했다는 이야기는 재미있는 전설로 기억하시면 돼요.</p>
+<p>자, 이제 건물 안쪽 통로로 들어가 볼게요.</p>
+<p>이번에는 머리 위를 한번 올려다보세요.</p>
+<p>놀라지 마세요.</p>
+<p>천장에 커다란 악어 한 마리가 매달려 있을 거예요.</p>
+<p>이것이 바로 브르노의 용이에요.</p>
+<p>잠깐만요. 분명 용이라고 했는데 왜 악어냐고요?</p>
+<p>좋은 질문이에요.</p>
+<p>지금 우리에게는 악어가 익숙하지만, 중세 유럽 내륙에 살던 사람들에게 악어는 쉽게 볼 수 없는 동물이었어요.</p>
+<p>커다란 입에 날카로운 이빨이 있고, 온몸이 비늘로 덮여 있으니 처음 보는 사람에게는 용처럼 느껴졌을 수도 있겠죠.</p>
+<p>브르노에는 옛날에 무서운 용이 나타나 사람들과 가축을 위협했다는 전설이 있어요.</p>
+<p>사람들은 용을 물리치기 위해 여러 가지 방법을 고민했어요.</p>
+<p>전설의 한 가지 버전에서는 누군가가 동물 가죽 안에 생석회를 넣어 용에게 먹였다고 해요.</p>
+<p>용이 그것을 삼킨 뒤 물을 마시면서 문제가 생겨 결국 죽었다는 이야기예요.</p>
+<p>그렇게 브르노 시민들이 용의 위협에서 벗어났다고 전해져요.</p>
+<p>물론 실제로 브르노에 용이 살았다는 뜻은 아니에요.</p>
+<p>천장에 매달린 것은 실제 악어의 표본이고, 정확히 어떤 경로로 브르노에 들어왔는지는 확실하지 않아요.</p>
+<p>어쨌든 브르노 시민들은 이 악어를 아주 사랑해요.</p>
+<p>기념품이나 도시의 여러 상징에서도 용을 찾아볼 수 있어요.</p>
+<p>브르노에서는 악어로 태어나도 용으로 승진할 수 있는 모양이에요.</p>
+<p>상당히 성공적인 인생이죠.</p>
+<p>자, 이번에는 통로에 걸려 있는 커다란 나무 바퀴를 찾아보세요.</p>
+<p>이 바퀴에도 재미있는 이야기가 있어요.</p>
+<p>옛날 레드니체라는 지역에 게오르크 비르크라는 수레바퀴 장인이 살았다고 해요.</p>
+<p>어느 날 그는 사람들과 내기를 했어요.</p>
+<p>하루 안에 나무를 베고, 그 나무로 바퀴를 만들고, 완성한 바퀴를 직접 굴려서 브르노까지 가져오겠다는 내기였어요.</p>
+<p>그 거리가 무려 50킬로미터가 넘어요.</p>
+<p>나무를 베고 바퀴를 만드는 것만으로도 상당히 힘들 텐데, 완성한 바퀴를 굴려서 50킬로미터 넘게 이동하겠다는 거예요.</p>
+<p>보통 술자리에서 내기를 할 때는 다음 날의 체력을 생각하지 않는 경우가 많죠.</p>
+<p>전설에 따르면 그는 결국 내기에 성공했다고 해요.</p>
+<p>그 바퀴가 지금까지 브르노의 상징으로 남아 있는 거예요.</p>
+<p>하지만 후대의 조사에서는 바퀴가 한 그루의 갓 벤 나무만으로 만들어진 것은 아니라는 결과도 나왔어요.</p>
+<p>그러니까 전설 속의 모든 내용이 실제 사실이라고 단정하기는 어려워요.</p>
+<p>그래도 브르노에서는 이 이야기를 기념하며 바퀴를 굴리는 행사도 열려요.</p>
+<p>우리 가족도 오늘 얼마나 걸었는지 한번 확인해 볼까요?</p>
+<p>아직 50킬로미터는 한참 남았으니까 힘들다고 하시면 안 돼요.</p>
+<p>농담이에요. 추운 날에는 적당히 쉬면서 다니는 게 최고예요.</p>
+<p>구시청사에는 높이 약 63미터의 전망탑도 있어요.</p>
+<p>전망대까지 올라가려면 계단을 173개나 올라가야 해요.</p>
+<p>올라가면 브르노 구시가지의 멋진 풍경을 볼 수 있지만, 오늘 점심에 많이 드셨다면 조금 고민해 보셔도 돼요.</p>
+<p>관광과 유산소 운동을 동시에 해결할 수 있는 장소이기는 하니까요.</p>
+<p>자, 이제 세 가지를 모두 확인하셨나요?</p>
+<p>삐뚤어진 첨탑, 천장에 매달린 악어, 그리고 커다란 나무 바퀴.</p>
+<p>브르노 사람들의 유머와 상상력이 잘 드러나는 장소였어요.</p>
+<p>다음 목적지로 이동하기 전에 따뜻한 커피나 차를 한 잔 마시면서 잠시 쉬어가도 좋아요.</p>
+<p>여행은 체력 시험이 아니니까요.</p>
+<p>이상으로 브르노 구시청사 해설을 마칠게요.</p>
+    </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/brno-old-town-hall.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(Math.round(audio.duration));
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '브르노 구시청사 (용과 삐뚤어진 첨탑)',
+        artist: '2027 유럽 가족여행 오디오 가이드',
+        album: '브르노 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-old-town-hall-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-old-town-hall-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
