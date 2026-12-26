@@ -219,6 +219,51 @@
     color: var(--muted);
     text-align: center;
   }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
   details.script {
     margin-top: 18px;
     background: var(--card);
@@ -272,6 +317,7 @@
     }
     .play { color: #1b1210; }
     .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
   }
 </style>
 </head>
@@ -287,6 +333,11 @@
       <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 5분 28초</p>
     </div>
   </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/brno-cathedral.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fbrno-cathedral.html;end">Chrome으로 열기</a>
+  </div>
 
   <section class="player" aria-label="오디오 플레이어">
     <div class="times">
@@ -316,6 +367,8 @@
     </div>
     <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
   </section>
+
+  <p class="mp3-row"><a href="audio/brno-cathedral.mp3" download="브르노_대성당_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
 
   <details class="script">
     <summary>
@@ -384,6 +437,18 @@
 <audio id="audio" src="audio/brno-cathedral.mp3" preload="auto" playsinline></audio>
 
 <script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
 (function () {
   var audio = document.getElementById('audio');
   var playBtn = document.getElementById('play');

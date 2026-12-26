@@ -80,9 +80,43 @@
   .howto strong { color: var(--ink); }
   .howto ol { margin: 8px 0 0; padding-left: 18px; }
   .howto li { margin: 3px 0; }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft, #f3e3d8);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 16px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
   footer { margin-top: 26px; text-align: center; font-size: 12px; color: var(--muted); }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #17191a; --card: #212426; --ink: #ece7df; --muted: #9d968c; --line: #34383b; --accent: #d2744f; --teal: #7fb5ae; }
+    :root { --bg: #17191a; --card: #212426; --ink: #ece7df; --muted: #9d968c; --line: #34383b; --accent: #d2744f; --accent-soft: #3a2a23; --teal: #7fb5ae; }
+    .chrome-banner a { color: #1b1210; }
   }
 </style>
 </head>
@@ -91,6 +125,11 @@
   <p class="eyebrow">2027 WINTER · PRAGUE · BRNO · VIENNA</p>
   <h1>2027 유럽 가족여행 오디오 가이드</h1>
   <p class="lead">현장에서 QR 코드를 찍거나 아래 목록을 눌러 바로 들으세요.</p>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/index.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Findex.html;end">Chrome으로 열기</a>
+  </div>
 
   <a class="guide" href="brno-cathedral.html">
     <img src="images/cover-512.png" alt="성 베드로와 바울 대성당">
@@ -115,5 +154,18 @@
 
   <footer>2027 유럽 가족여행 오디오 가이드</footer>
 </div>
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+</script>
 </body>
 </html>
