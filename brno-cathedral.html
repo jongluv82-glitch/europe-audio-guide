@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>성 베드로와 바울 대성당 · 브르노 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="브르노 성 베드로와 바울 대성당 오디오 가이드. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="브르노 대성당">
+<link rel="icon" type="image/png" href="images/cover-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-512.png" alt="브르노 성 베드로와 바울 대성당">
+    <div>
+      <p class="eyebrow">BRNO · 체코</p>
+      <h1>성 베드로와 바울 대성당</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 5분 28초</p>
+    </div>
+  </header>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">5:28</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="328" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>자, 여러분! 지금 눈앞에 보이는 건물이 바로 브르노의 자랑, 성 베드로와 바울 대성당이에요.</p>
+<p>이곳은 페트로프라는 언덕 위에 자리하고 있는데요. 브르노 사람들은 이 성당을 간단히 페트로프라고 부르기도 해요.</p>
+<p>먼저 고개를 들어서 저 뾰족한 탑 두 개를 바라보세요.</p>
+<p>높이가 무려 84미터나 돼요. 우리나라 아파트로 치면 대략 28층 높이죠. 보기만 해도 목이 조금 아프시죠? 사진은 잠시 후에 찍으셔도 되니까 우선 눈으로 감상해 보세요.</p>
+<p>그런데 재미있는 사실이 하나 있어요.</p>
+<p>이 성당의 역사는 약 900년이나 됐지만, 저 뾰족한 첨탑은 20세기 초에 완성됐어요. 성당 입장에서 보면 비교적 최근에 장만한 모자인 셈이죠.</p>
+<p>성당의 역사는 12세기 무렵까지 거슬러 올라가요.</p>
+<p>처음에는 로마네스크 양식의 작은 교회였지만, 브르노라는 도시가 성장하면서 여러 차례 증축과 개축을 거쳤어요.</p>
+<p>1777년에는 브르노에 가톨릭 교구가 설립되면서 주교가 자리하는 대성당이 되었어요.</p>
+<p>그렇다면 일반 성당과 대성당은 무슨 차이가 있을까요?</p>
+<p>건물이 크다고 무조건 대성당이 되는 건 아니에요. 가톨릭에서 대성당은 해당 교구를 책임지는 주교가 자리하는 성당을 의미해요.</p>
+<p>쉽게 말하면 지역 성당들의 본부 같은 곳이라고 생각하시면 돼요.</p>
+<p>성당의 외관을 자세히 보시면 창문과 지붕, 첨탑이 모두 위쪽을 향해 뾰족하게 만들어져 있죠?</p>
+<p>이것이 고딕 건축의 대표적인 특징이에요. 하늘과 신에게 가까이 다가가려는 종교적인 의미도 담겨 있어요.</p>
+<p>그런데 성당 내부로 들어가면 외관과는 또 다른 분위기를 느낄 수 있어요. 바로크 양식의 화려한 장식도 만나볼 수 있거든요.</p>
+<p>한 건물 안에서 여러 시대의 건축 양식을 볼 수 있다는 것이 유럽의 오래된 성당을 구경하는 재미예요.</p>
+<p>자, 이제 브르노 시민들이 아주 좋아하는 이야기를 하나 들려드릴게요.</p>
+<p>이곳 브르노에서는 정오를 알리는 종을 오전 11시에 울리는 독특한 전통이 있어요.</p>
+<p>시계가 고장 난 것도 아니고, 신부님이 점심을 한 시간 일찍 드시고 싶어서 그런 것도 아니에요.</p>
+<p>이 이야기의 배경은 1645년이에요.</p>
+<p>당시 유럽에서는 30년 전쟁이라는 아주 긴 전쟁이 벌어지고 있었어요.</p>
+<p>처음에는 가톨릭과 개신교 사이의 종교적인 갈등에서 시작됐지만, 시간이 지나면서 유럽 여러 나라가 영토와 권력을 놓고 싸우는 국제전쟁으로 확대됐어요.</p>
+<p>이때 스웨덴군은 합스부르크 왕가의 중심지인 빈으로 향하는 과정에서 브르노를 포위했어요.</p>
+<p>브르노는 지금도 체코와 오스트리아를 연결하는 중요한 위치에 있지만, 당시에도 군사적으로 중요한 도시였어요.</p>
+<p>브르노 시민들은 수적으로 불리한 상황에서도 약 넉 달 동안 도시를 지켜냈어요.</p>
+<p>당시 도시의 방어를 지휘했던 사람은 루이 라두이 드 수슈라는 프랑스 출신의 군인이었어요.</p>
+<p>이름이 조금 어렵죠? 굳이 외우실 필요는 없어요. 오늘 시험은 없으니까요.</p>
+<p>자, 여기서 유명한 전설이 등장해요.</p>
+<p>전해지는 이야기에 따르면 스웨덴군 지휘관은 정오까지 브르노를 점령하지 못하면 철수하겠다고 했대요.</p>
+<p>이 사실을 알게 된 브르노 사람들은 아주 기발한 생각을 해냈어요.</p>
+<p>정오를 알리는 종을 오전 11시에 울려버린 거예요.</p>
+<p>전설 속에서는 스웨덴군이 정오가 된 것으로 착각하고 결국 물러났다고 해요.</p>
+<p>말하자면 브르노 사람들이 한 시간짜리 시간 마술을 부려서 도시를 구한 셈이죠.</p>
+<p>물론 실제로 종소리 때문에 스웨덴군이 철수했다는 사실이 역사적으로 입증된 것은 아니에요.</p>
+<p>하지만 브르노 시민들은 지금도 오전 11시에 정오의 종을 울리면서 이 전설을 기억하고 있어요.</p>
+<p>그리고 재미있는 사실이 하나 더 있어요.</p>
+<p>혹시 주머니에 체코 돈 10코루나짜리 동전이 있으신가요?</p>
+<p>동전을 꺼내서 자세히 살펴보세요.</p>
+<p>바로 여러분 앞에 있는 성 베드로와 바울 대성당의 모습이 새겨져 있어요.</p>
+<p>동전이 없다고 굳이 물건을 사러 가실 필요는 없어요. 가족 중에 누군가는 가지고 있겠죠?</p>
+<p>그만큼 이 성당은 브르노뿐만 아니라 체코를 대표하는 건축물 가운데 하나예요.</p>
+<p>브르노는 프라하에 이어 체코에서 두 번째로 큰 도시이자 모라비아 지방의 역사적인 중심지예요.</p>
+<p>프라하가 보헤미아 지방을 대표한다면, 브르노는 모라비아 지방을 대표한다고 생각하시면 돼요.</p>
+<p>모라비아는 와인으로도 유명한 지역이에요. 체코 하면 대부분 맥주부터 떠올리지만, 모라비아에서는 와인도 상당히 중요한 문화랍니다.</p>
+<p>이제 성당 주변을 한번 둘러보세요.</p>
+<p>이곳이 언덕 위에 자리하고 있어서 주변 도시의 풍경도 감상할 수 있어요.</p>
+<p>900년 가까운 시간 동안 수많은 사람들이 이곳을 오갔고, 전쟁과 종교적인 갈등, 도시의 발전을 지켜봤을 거예요.</p>
+<p>그런 역사를 알고 다시 성당을 바라보면 처음 봤을 때와는 조금 다른 느낌이 들지 않으세요?</p>
+<p>자, 이제 자유롭게 사진도 찍으시고 주변 풍경도 감상해 보세요.</p>
+<p>가족사진도 꼭 한 장 남기시고요. 건물 사진만 잔뜩 찍어 가면 나중에 가족들이 서운해할 수도 있거든요.</p>
+<p>이상으로 브르노의 성 베드로와 바울 대성당 해설을 마칠게요.</p>
+<p>즐거운 여행 되세요!</p>
+    </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/brno-cathedral.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(audio.duration);
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '성 베드로와 바울 대성당 · 브르노',
+        artist: '2027 유럽 가족여행 오디오 가이드',
+        album: '브르노 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
