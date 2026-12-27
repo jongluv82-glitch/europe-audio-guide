@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>브르노 양배추 시장 (젤니 트르흐) · 브르노 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="브르노 양배추 시장(젤니 트르흐) 오디오 가이드. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="브르노 양배추 시장">
+<link rel="icon" type="image/png" href="images/cover-cabbage-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon-cabbage.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-cabbage-512.png" alt="브르노 양배추 시장">
+    <div>
+      <p class="eyebrow">BRNO · 체코</p>
+      <h1>브르노 양배추 시장 (젤니 트르흐)</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 9분 25초</p>
+    </div>
+  </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/brno-cabbage-market.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fbrno-cabbage-market.html;end">Chrome으로 열기</a>
+  </div>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">9:25</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="564.84" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <p class="mp3-row"><a href="audio/brno-cabbage-market.mp3" download="브르노_양배추_시장_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>자, 여러분! 대성당에서 내려와 도착한 곳은 브르노의 양배추 시장이에요.</p>
+<p>체코어로는 젤니 트르흐라고 불러요.</p>
+<p>이름을 듣고 양배추만 판매하는 시장이라고 생각하셨나요?</p>
+<p>다행히 양배추만 판매하지는 않아요. 양배추만 700년 동안 팔았다면 브르노 시민들도 상당히 지겨웠을 거예요.</p>
+<p>이곳은 채소와 과일, 꽃, 다양한 농산물을 판매하는 전통시장이에요.</p>
+<p>시장의 역사는 무려 13세기까지 거슬러 올라가요.</p>
+<p>우리나라로 치면 고려시대부터 장사를 시작해서 조선시대를 거쳐 오늘날까지 이어진 셈이에요.</p>
+<p>부동산 중개업자들이 좋아할 만한 곳이죠. 무려 700년 동안 검증된 상권이니까요.</p>
+<p>당시에는 주변 농촌의 농민들이 수레에 농산물을 싣고 이곳으로 들어왔어요.</p>
+<p>시장에서 농산물을 판매하고 필요한 생활용품을 구입했어요.</p>
+<p>지금처럼 대형마트나 인터넷 쇼핑이 없었던 시대에는 시장이 시민들의 생활에서 아주 중요한 역할을 했어요.</p>
+<p>물건을 사고파는 것은 물론이고 다른 지역의 소식도 들을 수 있었어요.</p>
+<p>시장에 나갔다가 이웃을 만나 이야기를 나누다 보면 정작 사려고 했던 물건을 잊어버리는 사람도 있었겠죠.</p>
+<p>수백 년 전이나 지금이나 사람 사는 모습은 크게 다르지 않았을 거예요.</p>
+<p>그런데 왜 하필 양배추 시장이라는 이름이 붙었을까요?</p>
+<p>양배추는 유럽 사람들에게 오랫동안 중요한 식재료였어요.</p>
+<p>비교적 재배하기 쉽고, 소금에 절여 발효시키면 오랫동안 보관할 수 있었거든요.</p>
+<p>유럽의 대표적인 발효 양배추 요리인 사워크라우트도 이러한 식생활에서 발전했어요.</p>
+<p>우리나라의 김치와 비슷한 역할을 했다고 생각하시면 이해하기 쉬워요.</p>
+<p>다만 한국 사람이 처음 사워크라우트를 먹으면 김치를 담그다가 고춧가루와 마늘을 깜빡한 것 같은 느낌이 들 수도 있어요.</p>
+<p>중세시대에는 겨울을 보내기 위해 식량을 미리 저장하는 일이 매우 중요했어요.</p>
+<p>냉장고도 없고, 한겨울에 신선한 채소를 다른 나라에서 수입해 오는 것도 어려웠으니까요.</p>
+<p>참고로 지금 체코 음식에 빠지지 않는 감자는 이 시장이 처음 생겼을 때는 유럽에 없었어요.</p>
+<p>감자는 아메리카 대륙에서 유럽으로 전해진 작물이거든요.</p>
+<p>그러니까 중세 초기 유럽에는 감자튀김도, 감자칩도 없었어요.</p>
+<p>맥주는 있었는데 감자튀김이 없었다니 조금 안타까운 시대였네요.</p>
+<p>자, 이제 광장 중앙에 있는 거대한 석조 분수를 바라봐 주세요.</p>
+<p>이것이 바로 파르나스 분수예요.</p>
+<p>1690년대에 만들어진 바로크 양식의 분수로, 유명한 건축가 요한 베른하르트 피셔 폰 에를라흐가 설계했어요.</p>
+<p>이 건축가는 오스트리아 빈의 카를 성당을 설계한 인물이기도 해요.</p>
+<p>나중에 빈에서 카를 성당을 보게 된다면 오늘 이 분수를 떠올려 보세요.</p>
+<p>분수의 모습을 자세히 살펴보면 평범한 분수와는 상당히 다르죠?</p>
+<p>커다란 바위산과 동굴처럼 생긴 구조물에 여러 인물과 동물의 조각상이 배치되어 있어요.</p>
+<p>바로크 시대의 예술가들은 화려하고 극적인 표현을 좋아했어요.</p>
+<p>그냥 물이 나오는 시설 하나를 만드는 것으로는 만족하지 못했던 거예요.</p>
+<p>신화와 역사, 예술까지 전부 집어넣었어요.</p>
+<p>요즘 같으면 분수 하나 설치하는데 설계 변경이 도대체 몇 번이나 발생한 거냐는 이야기가 나왔을지도 모르겠네요.</p>
+<p>분수 아래쪽에는 그리스 신화의 영웅 헤라클레스가 표현되어 있어요.</p>
+<p>헤라클레스는 엄청난 힘을 가진 영웅으로 유명하죠.</p>
+<p>분수 주변에는 고대의 여러 제국을 상징하는 인물들도 배치되어 있어요.</p>
+<p>당시 유럽 사람들이 생각했던 문명과 세계의 질서를 예술적으로 표현한 작품이에요.</p>
+<p>이 분수는 과거 시민들에게 물을 공급하는 실용적인 역할도 했어요.</p>
+<p>당시에는 집에서 수도꼭지를 틀어 물을 사용하는 것이 일반적이지 않았어요.</p>
+<p>사람들은 우물이나 공공 분수에서 물을 길어 집으로 가져가야 했어요.</p>
+<p>요리할 물도 가져오고, 빨래할 물도 가져오고, 몸을 씻을 물도 가져와야 했어요.</p>
+<p>하루에 몇 번씩 물을 길어 나르다 보면 굳이 헬스장에 등록할 필요가 없었겠죠.</p>
+<p>지금은 수도꼭지 하나로 해결되는 일이 당시에는 상당한 노동이었던 거예요.</p>
+<p>여러분이 방문한 지금은 한겨울이라 분수에서 물이 나오지 않을 수도 있어요.</p>
+<p>고장 난 것이 아니라 겨울철 동파를 예방하기 위해 가동을 중단하는 경우가 있으니까 걱정하지 마세요.</p>
+<p>그런데 이 광장에는 눈에 보이지 않는 또 하나의 세계가 숨어 있어요.</p>
+<p>바로 지하 미로예요.</p>
+<p>지금 여러분이 서 있는 광장 주변의 지하에는 오래된 저장고와 통로들이 남아 있어요.</p>
+<p>중세부터 상인들은 지하 공간에 식료품과 와인, 맥주 등을 보관했어요.</p>
+<p>지하 공간은 지상보다 온도 변화가 적었기 때문에 식품을 저장하기에 유리했거든요.</p>
+<p>쉽게 말하면 전기 없이 사용하는 대형 냉장고였던 셈이에요.</p>
+<p>전기요금은 나오지 않았지만 물건을 꺼낼 때마다 계단을 내려가야 했다는 단점은 있었겠네요.</p>
+<p>오늘은 지상 관광 위주로 이동하기 때문에 지하 미로까지 들어가지는 않을 예정이에요.</p>
+<p>하지만 지금 밟고 있는 땅 아래에도 수백 년 전 시민들의 생활 흔적이 남아 있다는 사실을 기억해 주세요.</p>
+<p>자, 이번에는 광장 주변에 있는 레두타 극장을 찾아볼게요.</p>
+<p>이곳에는 아주 유명한 음악가와 관련된 이야기가 있어요.</p>
+<p>바로 볼프강 아마데우스 모차르트예요.</p>
+<p>1767년, 당시 열한 살이었던 모차르트가 브르노를 방문했어요.</p>
+<p>모차르트는 아버지 레오폴트와 누나 마리아 안나와 함께 유럽 여러 도시를 여행하며 공연하고 있었어요.</p>
+<p>누나 역시 뛰어난 음악적 재능을 가진 연주자였어요.</p>
+<p>어린 모차르트는 이미 유럽의 여러 왕실과 귀족들 앞에서 공연한 경험이 있었어요.</p>
+<p>열한 살이면 보통 학교에 다니면서 숙제하고 친구들과 놀 나이잖아요?</p>
+<p>그런데 모차르트는 이미 해외 공연 경력을 쌓고 있었어요.</p>
+<p>이런 이야기를 듣고 괜히 자신과 비교하지는 마세요.</p>
+<p>모차르트는 인류 역사에서도 상당히 예외적인 인물이니까요.</p>
+<p>당시 오스트리아의 빈에서는 천연두가 유행하고 있었어요.</p>
+<p>모차르트 가족은 전염병을 피해 모라비아 지역으로 이동했어요.</p>
+<p>하지만 모차르트는 결국 천연두에 걸렸고, 올로모우츠에서 치료를 받았어요.</p>
+<p>다행히 건강을 회복한 모차르트는 브르노로 돌아와 공연을 이어갔어요.</p>
+<p>그리고 1767년 12월 30일, 바로 이 레두타 극장에서 누나와 함께 공연했어요.</p>
+<p>지금으로부터 250년이 훨씬 넘은 일이에요.</p>
+<p>극장 앞에 있는 독특한 모차르트 조각상도 찾아보세요.</p>
+<p>어린아이의 몸에 어른스러운 얼굴을 하고 있고, 한쪽 날개가 달려 있어요.</p>
+<p>어린 나이에 이미 뛰어난 음악적 재능을 보여준 모차르트를 표현한 현대 조각 작품이에요.</p>
+<p>처음 보면 음악 교과서에서 보았던 모차르트와 조금 달라서 당황할 수도 있어요.</p>
+<p>어린아이인데 얼굴은 인생의 모든 고난을 경험한 사람처럼 보이거든요.</p>
+<p>하지만 그것도 예술가가 의도한 독특한 표현이라고 생각하시면 돼요.</p>
+<p>레두타 극장은 중부 유럽의 오래된 극장 가운데 하나예요.</p>
+<p>오랜 세월 동안 화재와 개축을 겪으면서도 공연장으로서의 역사를 이어왔어요.</p>
+<p>과거의 극장은 단순히 음악이나 연극을 감상하는 장소만은 아니었어요.</p>
+<p>사람들이 서로 만나고 최신 유행을 확인하며 자신의 사회적 지위를 보여주는 사교의 공간이기도 했어요.</p>
+<p>공연을 보러 갔지만 정작 누가 어떤 옷을 입고 왔는지가 더 궁금했던 사람들도 있었겠죠.</p>
+<p>당시에는 소셜미디어가 없었으니까 극장이 일종의 오프라인 소셜미디어 역할을 했던 셈이에요.</p>
+<p>자, 이제 광장 전체를 다시 한번 바라봐 주세요.</p>
+<p>한쪽에서는 농산물을 판매하고, 가운데에서는 시민들이 물을 길어오고, 다른 한쪽에서는 천재 음악가가 공연했어요.</p>
+<p>그리고 광장 아래에서는 식량과 와인을 보관했어요.</p>
+<p>이 작은 광장 안에 브르노 시민들의 경제와 생활, 문화와 예술이 모두 담겨 있는 거예요.</p>
+<p>잠시 주변을 둘러보면서 기념사진을 남겨보세요.</p>
+<p>양배추 시장에 왔다고 해서 양배추를 꼭 구입하실 필요는 없어요.</p>
+<p>유럽에서 양배추를 사서 캐리어에 넣고 한국까지 가져가는 것은 관광이라기보다는 농산물 수입 업무에 가까우니까요.</p>
+<p>자, 이제 다음 목적지는 브르노 구시청사예요.</p>
+<p>이곳에서 걸어서 몇 분이면 도착할 수 있어요.</p>
+<p>그곳에는 삐뚤어진 첨탑과 하루 만에 만들었다는 나무 바퀴, 그리고 악어로 태어나 용으로 승진한 특별한 동물이 기다리고 있어요.</p>
+<p>브르노의 재미있는 전설을 만나러 가볼까요?</p>
+    </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/brno-cabbage-market.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(Math.round(audio.duration));
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '브르노 양배추 시장 (젤니 트르흐)',
+        artist: '2027 유럽 가족여행 오디오 가이드',
+        album: '브르노 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-cabbage-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-cabbage-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
