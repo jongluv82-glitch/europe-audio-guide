@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>하벨 시장 · 800년 역사의 프라하 전통시장 · 프라하 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="프라하 하벨 시장 오디오 가이드. 800년 역사의 프라하 전통시장. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="하벨 시장">
+<link rel="icon" type="image/png" href="images/cover-prague-havel-market-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon-prague-havel-market.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-prague-havel-market-512.png" alt="하벨 시장 · 800년 역사의 프라하 전통시장">
+    <div>
+      <p class="eyebrow">PRAGUE · 체코</p>
+      <h1>하벨 시장 · 800년 역사의 프라하 전통시장</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 10분 1초</p>
+    </div>
+  </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/prague-havel-market.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fprague-havel-market.html;end">Chrome으로 열기</a>
+  </div>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">10:01</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="601.37" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <p class="mp3-row"><a href="audio/prague-havel-market.mp3" download="프라하_하벨_시장_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>자, 여러분! 이번에 도착한 곳은 프라하의 하벨 시장이에요.</p>
+<p>우리나라의 남대문시장이나 전통시장을 떠올리면 이해하기 쉬워요.</p>
+<p>다만 이 시장에는 아주 특별한 점이 하나 있어요.</p>
+<p>바로 나이예요.</p>
+<p>이 시장이 시작된 해는 무려 1232년이에요.</p>
+<p>거의 800년이라는 시간 동안 이 지역에서는 사람들이 물건을 사고팔아 왔어요.</p>
+<p>1232년이면 우리나라에서는 고려 시대였고, 몽골의 침입을 피해 강화도로 수도를 옮겼던 해이기도 해요.</p>
+<p>그 시절부터 존재했던 시장을 우리가 지금 구경하고 있는 거예요.</p>
+<p>여기서 만약 어떤 상인이 우리 가게는 전통이 오래되었습니다라고 자랑한다면, 일단 몇백 년 정도는 되어야 명함을 내밀 수 있겠네요.</p>
+<p>처음 만들어졌을 당시의 하벨 시장은 지금보다 훨씬 넓은 지역에 걸쳐 있었어요.</p>
+<p>현재 시장이 있는 거리뿐만 아니라 주변 거리까지 상업 공간으로 사용되었죠.</p>
+<p>지금은 과일과 기념품, 장난감, 공예품을 판매하는 시장이지만 중세 시대에는 사람들의 생존에 꼭 필요한 장소였어요.</p>
+<p>그렇다면 800년 전 프라하의 시장에서는 사람들이 어떤 모습으로 장을 봤을까요?</p>
+<p>잠시 상상해 볼게요.</p>
+<p>여러분은 중세 시대 프라하에 살고 있는 평범한 시민이에요.</p>
+<p>아침에 일어났는데 집에 먹을 것이 없습니다.</p>
+<p>그렇다면 가장 먼저 무엇을 해야 할까요?</p>
+<p>스마트폰을 꺼내 배달 앱을 열어야겠죠?</p>
+<p>앗, 죄송합니다.</p>
+<p>아직 스마트폰이 발명되려면 수백 년을 더 기다려야 해요.</p>
+<p>배달 앱도 없고, 편의점도 없고, 냉장고도 없어요.</p>
+<p>결국 두 다리로 직접 시장까지 걸어와야 해요.</p>
+<p>시장에는 주변 농촌에서 가져온 채소와 과일, 곡물, 생선, 고기 등을 판매하는 상인들이 있었을 거예요.</p>
+<p>빵을 만드는 사람, 신발을 만드는 사람, 천을 판매하는 사람, 각종 도구를 만드는 장인들도 도시의 상업 활동에 참여했어요.</p>
+<p>에어컨도 없고 냉장 시설도 부족했으니 신선한 식재료를 보관하는 것은 상당히 어려웠어요.</p>
+<p>특히 여름에는 고기나 생선이 쉽게 상할 수 있었죠.</p>
+<p>그래서 사람들은 소금에 절이거나 말리고, 연기에 그을리는 방법으로 음식을 오래 보관했어요.</p>
+<p>오늘날 우리가 맛있게 먹는 훈제 햄과 소시지에도 이런 오래된 음식 보관 기술이 이어지고 있답니다.</p>
+<p>지금은 훈제 향이 좋다고 일부러 돈을 더 내고 사 먹지만, 옛날에는 음식을 오래 보존하기 위해 필요한 방법이었어요.</p>
+<p>그렇다면 냉장고가 없던 사람들은 겨울이 오면 좋아했을까요?</p>
+<p>음식을 보관하기에는 유리했겠지만, 집 안도 냉장고처럼 변할 수 있었으니 마냥 기쁘지는 않았겠죠.</p>
+<p>가족 모두가 이불 속으로 들어가서 누가 장작을 가지러 나갈 것인지 서로 눈치를 봤을 것 같아요.</p>
+<p>중세의 평범한 시민들이 자주 먹었던 음식은 빵과 곡물로 만든 죽, 채소, 콩류 등이었어요.</p>
+<p>고기를 매일 푸짐하게 먹는 생활은 모든 사람에게 당연한 것이 아니었죠.</p>
+<p>경제적으로 여유 있는 사람과 그렇지 않은 사람의 식탁에는 차이가 있었어요.</p>
+<p>오늘날에는 식당에서 메뉴판을 펼쳐 놓고 무얼 먹을까 고민하지만, 당시 가난한 사람들은 무엇을 먹을 수 있을까 고민하는 경우도 많았답니다.</p>
+<p>그러니 오늘 점심에 따뜻한 음식을 먹을 수 있다는 사실은 생각보다 감사한 일이에요.</p>
+<p>물론 메뉴판을 보고 가족 네 명이 모두 다른 음식을 먹고 싶다고 할 수도 있겠지만요.</p>
+<p>중세 시대 시장의 또 다른 재미는 가격 흥정이었어요.</p>
+<p>지금처럼 모든 상품에 정해진 가격표가 붙어 있는 것은 아니었어요.</p>
+<p>상인은 자신의 물건을 조금이라도 비싸게 팔고 싶어 하고, 손님은 조금이라도 저렴하게 사고 싶어 했겠죠.</p>
+<p>이 사과는 정말 좋은 사과입니다!</p>
+<p>얼마인데요?</p>
+<p>열 닢입니다!</p>
+<p>너무 비싼데요?</p>
+<p>그럼 아홉 닢에 드리겠습니다!</p>
+<p>일곱 닢이면 안 될까요?</p>
+<p>이런 대화가 오갔을 수도 있어요.</p>
+<p>물론 가격과 대화는 이해를 돕기 위해 상상한 것이에요.</p>
+<p>상인과 손님 사이의 밀고 당기기는 수백 년이 지나도 쉽게 사라지지 않는 것 같아요.</p>
+<p>아마 중세 시대에도 흥정을 아주 잘해서 가족들에게 칭찬받는 사람이 있었겠죠.</p>
+<p>반대로 물건을 너무 비싸게 사 와서 집에 도착하자마자 가족들에게 잔소리를 듣는 사람도 있었을 거예요.</p>
+<p>시장이 발전하면서 물건의 무게와 품질을 관리하는 것도 중요해졌어요.</p>
+<p>상인이 저울을 속이거나 상품의 양을 줄여 판매한다면 손님들이 피해를 입을 수 있었으니까요.</p>
+<p>유럽의 여러 중세 도시에서는 시장의 질서를 유지하기 위한 규칙과 관리 체계를 운영했어요.</p>
+<p>예를 들어 빵의 가격이나 무게를 관리하거나, 저울과 측정 도구를 검사하기도 했죠.</p>
+<p>그 시절에도 물건을 정직하게 판매하는 것이 중요했던 거예요.</p>
+<p>지금과 달리 인터넷 쇼핑몰에 별점 한 개를 남기는 방법은 없었지만요.</p>
+<p>그런데 생각해 보면 중세 시대의 소문은 인터넷 리뷰만큼이나 무서웠을 수도 있어요.</p>
+<p>물건을 속여 팔았다는 소문이 시장 전체에 퍼지면 손님들이 찾아오지 않을 수 있었으니까요.</p>
+<p>시장은 물건을 사고파는 장소인 동시에 사람들의 이야기가 모이는 장소이기도 했어요.</p>
+<p>옆 마을에서는 무슨 일이 있었는지, 어떤 물건이 새로 들어왔는지, 세금은 얼마나 내야 하는지 등 다양한 소식이 시장을 통해 퍼졌어요.</p>
+<p>오늘날의 뉴스와 인터넷 커뮤니티, 동네 단체 채팅방을 합쳐 놓은 장소라고 생각하면 돼요.</p>
+<p>자, 이제 800년 전의 상상을 끝내고 현재의 하벨 시장으로 돌아와 볼까요?</p>
+<p>주변 상점들을 천천히 살펴보세요.</p>
+<p>프라하의 풍경이 그려진 마그넷과 엽서, 나무 장난감, 인형, 도자기, 장신구 같은 물건들을 만날 수 있어요.</p>
+<p>그중 체코의 전통적인 인형극 문화와 관련된 기념품도 찾아볼 수 있답니다.</p>
+<p>체코와 슬로바키아의 인형극은 오랜 역사와 전통을 지닌 문화예요.</p>
+<p>사람들은 나무로 만든 인형을 움직이며 재미있는 이야기와 공연을 만들어 왔어요.</p>
+<p>텔레비전도 없고 영화관도 흔하지 않았던 시절, 어린이와 어른 모두가 함께 즐길 수 있는 오락이었죠.</p>
+<p>요즘 어린이들이 유튜브에서 재미있는 영상을 찾아본다면, 옛날 어린이들은 움직이는 나무 인형을 보면서 웃고 즐겼던 거예요.</p>
+<p>다른 상점에서는 체코의 유리 공예품이나 크리스털 장식품을 볼 수도 있어요.</p>
+<p>체코는 아름다운 유리 제품을 만드는 전통으로 유명한 나라예요.</p>
+<p>특히 보헤미안 크리스털이라는 이름은 세계적으로 잘 알려져 있답니다.</p>
+<p>반짝반짝 빛나는 유리 제품을 보면 사고 싶은 마음이 생길 수도 있어요.</p>
+<p>하지만 여행 가방에 넣어 한국까지 무사히 가져갈 수 있는지도 생각해 보세요.</p>
+<p>아름다운 크리스털 컵을 샀는데 한국 공항에 도착해 크리스털 퍼즐로 변해 있다면 상당히 슬픈 일이잖아요.</p>
+<p>그리고 한 가지 재미있는 쇼핑 미션을 드릴게요.</p>
+<p>가족이 각자 만약 이 시장에서 기념품을 하나만 골라야 한다면 무엇을 고를지 생각해 보세요.</p>
+<p>꼭 실제로 구매할 필요는 없어요.</p>
+<p>누군가는 여행지 마그넷을 고를 수도 있고, 누군가는 귀여운 인형을 고를 수도 있고, 누군가는 아무것도 필요 없다며 먹을 것만 찾을 수도 있겠죠.</p>
+<p>어쩌면 가장 현명한 사람은 이미 기념품을 충분히 가지고 있다며 자신의 지갑을 끝까지 지켜내는 사람일지도 몰라요.</p>
+<p>물건을 구매할 때는 가격표를 잘 확인하세요.</p>
+<p>특히 체코의 화폐 단위는 코루나예요.</p>
+<p>가격표에 적힌 숫자만 보고 한국 돈과 혼동하면 안 돼요.</p>
+<p>100이라는 숫자가 적혀 있다고 해서 100원은 아니니까요.</p>
+<p>그랬다가는 기념품을 열 개씩 사 들고 나올 수도 있어요.</p>
+<p>같은 상품이라도 상점마다 가격이 다를 수 있으니 주변을 한 번 더 둘러보고 구매하는 것도 좋은 방법이에요.</p>
+<p>그리고 관광객이 많은 장소에서는 휴대전화와 지갑도 잘 챙겨 주세요.</p>
+<p>풍경과 상품에 집중하다 보면 자신의 가방에는 관심을 잃기 쉬우니까요.</p>
+<p>마지막으로 시장 주변 건물들도 한번 살펴보세요.</p>
+<p>수백 년 동안 도시가 변화하면서 건물의 모습과 판매하는 상품도 달라졌어요.</p>
+<p>옛날에는 사람들이 생존에 필요한 물건을 사기 위해 시장을 찾아왔다면, 오늘날에는 세계 여러 나라에서 온 사람들이 여행의 추억을 남기기 위해 찾아와요.</p>
+<p>하지만 서로 만나 이야기하고, 물건을 구경하고, 마음에 드는 것을 발견하는 즐거움은 그때나 지금이나 비슷하지 않을까요?</p>
+<p>그것이 하벨 시장이 오랜 세월 동안 살아 있는 공간으로 남을 수 있었던 이유일지도 몰라요.</p>
+<p>자, 이제 충분히 구경했다면 슬슬 점심을 먹으러 갈 시간이에요.</p>
+<p>다음 목적지는 체코 전통 음식을 맛볼 수 있는 식당이에요.</p>
+<p>체코 사람들은 무엇을 먹고 살아왔을까요?</p>
+<p>왜 고기 옆에 밥 대신 빵처럼 생긴 음식이 나올까요?</p>
+<p>그리고 도대체 체코 사람들은 왜 그렇게 맥주를 좋아하는 걸까요?</p>
+<p>다음 이야기에서 그 비밀을 하나씩 알아보도록 해요.</p>
+<p>기념품을 고르느라 열심히 움직인 여러분의 두뇌와 지갑도 잠시 쉬게 해주고, 이제는 배를 즐겁게 해줄 차례입니다!</p>
+  </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/prague-havel-market.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(Math.round(audio.duration)).padStart(5, '0');
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '하벨 시장 · 800년 역사의 프라하 전통시장',
+        artist: '2027 유럽 가족여행 오디오 가이드 · 약 10분 1초',
+        album: '프라하 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-prague-havel-market-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-prague-havel-market-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
