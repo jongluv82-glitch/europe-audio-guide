@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>프라하 3일차 인트로 · 신시가지(노베 므네스토)와 사람들 · 프라하 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="프라하 3일차 인트로 오디오 가이드. 신시가지(노베 므네스토)와 사람들. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="프라하 3일차 인트로">
+<link rel="icon" type="image/png" href="images/cover-prague-day3-intro-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon-prague-day3-intro.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-prague-day3-intro-512.png" alt="프라하 3일차 인트로 · 신시가지(노베 므네스토)와 사람들">
+    <div>
+      <p class="eyebrow">PRAGUE · 체코</p>
+      <h1>프라하 3일차 인트로 · 신시가지(노베 므네스토)와 사람들</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 9분 37초</p>
+    </div>
+  </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/prague-day3-intro.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fprague-day3-intro.html;end">Chrome으로 열기</a>
+  </div>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">09:37</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="577.13" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <p class="mp3-row"><a href="audio/prague-day3-intro.mp3" download="프라하_3일차_인트로_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>안녕하세요! 여러분, 프라하에서 맞이하는 세 번째 날이에요.</p>
+<p>어제는 프라하의 역사와 아름다운 건축물을 만나보았다면, 오늘은 조금 다른 프라하를 만나러 떠날 거예요.</p>
+<p>왕과 귀족이 살았던 도시에서 벗어나, 사람들이 물건을 사고팔고, 밥을 먹고, 친구를 만나고, 때로는 세상을 바꾸기 위해 거리로 나왔던 곳을 돌아볼 예정이에요.</p>
+<p>물론 오늘도 사진은 많이 찍을 거예요. 유럽 여행에서 사진을 찍지 않는다는 건 치킨을 주문하고 닭다리를 안 먹는 것과 비슷하니까요.</p>
+<p>자, 그럼 오늘의 여행을 시작해 볼까요?</p>
+<p>먼저 우리가 방문할 지역은 프라하의 신시가지예요.</p>
+<p>체코어로는 노베 므네스토라고 불러요.</p>
+<p>신시가지라는 이름을 들으면 새로 지은 아파트와 반짝반짝한 건물들이 가득한 동네라고 생각할 수 있어요.</p>
+<p>그런데 이곳이 만들어진 해는 무려 1348년이에요.</p>
+<p>잘못 들으신 게 아니에요. 정말 1348년이에요.</p>
+<p>우리나라에서는 아직 고려가 존재하고 있었고, 조선이라는 나라가 세워지기도 44년 전이었어요.</p>
+<p>그런데 체코 사람들은 지금도 이곳을 새로운 도시라고 부르고 있어요.</p>
+<p>거의 700년 된 동네가 신도시라니, 한국의 신도시 개발 담당자들이 들으면 꽤 당황할 것 같아요.</p>
+<p>이 도시를 만든 사람은 체코 역사에서 아주 중요한 인물인 카를 4세예요.</p>
+<p>카를교에도 이름을 남긴 바로 그 왕이에요.</p>
+<p>카를 4세는 프라하를 유럽의 중심 도시로 발전시키고 싶어 했어요.</p>
+<p>당시 프라하에는 사람들이 몰려들고 있었지만, 기존 도시의 공간은 한정되어 있었어요. 장사할 곳도 부족하고, 사람들이 살아갈 집도 더 필요했죠.</p>
+<p>그래서 카를 4세는 기존 도시 바깥에 새로운 도시를 건설하기로 했어요.</p>
+<p>오늘날로 치면 대규모 신도시 개발 사업을 시작한 거예요.</p>
+<p>다만 그 시절에는 굴착기도 없었고, 크레인도 없었고, 레미콘 차량도 없었어요.</p>
+<p>인터넷으로 아파트 청약을 신청할 수도 없었겠죠.</p>
+<p>모든 건축 자재를 사람과 말의 힘으로 운반하고, 돌을 하나씩 쌓아 건물을 만들어야 했어요.</p>
+<p>그렇게 만들어진 도시를 우리가 지금 걸어 다니고 있는 거예요.</p>
+<p>오늘 첫 번째 목적지는 바츨라프 광장이에요.</p>
+<p>그런데 광장이라고 해서 둥글거나 네모난 넓은 공간을 생각하면 조금 놀랄 수도 있어요.</p>
+<p>바츨라프 광장은 길고 넓은 대로처럼 생겼거든요.</p>
+<p>이곳은 과거에 말을 사고팔던 시장이었어요.</p>
+<p>왜 하필 말이었을까요?</p>
+<p>중세 시대에는 말이 현대의 자동차와 비슷한 역할을 했기 때문이에요.</p>
+<p>사람을 태우고, 물건을 나르고, 군인들을 전쟁터로 데려다주기도 했어요.</p>
+<p>힘이 좋은 말은 오늘날의 대형 트럭과 비슷했고, 빠르고 멋진 말은 스포츠카 같은 존재였겠죠.</p>
+<p>당시 부자들은 좋은 말을 타고 다니며 자신의 부와 지위를 뽐낼 수 있었어요.</p>
+<p>물론 자동차와는 결정적인 차이가 하나 있었어요.</p>
+<p>자동차는 주차해 놓으면 얌전히 있지만, 말은 주차해 놓아도 계속 밥을 달라고 한다는 점이에요.</p>
+<p>게다가 배기가스 대신 아주 신선한 비료를 생산했죠.</p>
+<p>중세 도시의 거리에서는 아름다운 건물을 감상하는 것만큼이나 발밑을 조심하는 것도 중요했을 거예요.</p>
+<p>하지만 바츨라프 광장은 단순히 말을 판매하던 장소로만 남지 않았어요.</p>
+<p>오랜 세월이 흐르면서 체코 사람들이 자신의 생각을 표현하고, 자유와 더 나은 세상을 요구하기 위해 모이는 중요한 장소가 되었어요.</p>
+<p>그래서 오늘 우리가 보는 이 광장에는 상점과 카페뿐만 아니라 체코 사람들의 희망과 용기, 그리고 아픈 역사도 함께 남아 있어요.</p>
+<p>자세한 이야기는 광장에 도착하면 다시 들려드릴게요.</p>
+<p>그다음으로 찾아갈 곳은 루체르나 궁전이에요.</p>
+<p>이곳에서는 여러분이 예상하지 못했던 아주 이상한 말을 만나게 될 거예요.</p>
+<p>보통 왕이나 영웅의 동상을 보면 멋진 말을 타고 위풍당당하게 서 있잖아요?</p>
+<p>그런데 이곳의 말은 상황이 조금 달라요.</p>
+<p>말이 거꾸로 매달려 있어요.</p>
+<p>그 위에는 사람이 아주 태연하게 앉아 있고요.</p>
+<p>처음 보면 도대체 누가 설치하다가 방향을 잘못 잡은 게 아닌가 싶지만, 사실은 의도적으로 그렇게 만든 예술 작품이에요.</p>
+<p>체코에는 권력이나 사회의 모습을 유머와 풍자로 표현하는 흥미로운 예술 문화가 있어요.</p>
+<p>멋지고 진지한 동상만 바라보다가 갑자기 거꾸로 매달린 말을 만나면, 프라하에도 상당히 장난기 많은 사람들이 살고 있다는 사실을 느낄 수 있을 거예요.</p>
+<p>그리고 다음 목적지는 하벨 시장이에요.</p>
+<p>시장에 들어서면 다양한 기념품과 상품들을 구경할 수 있을 거예요.</p>
+<p>중세 시대에는 시장이 지금보다 훨씬 더 중요한 장소였어요.</p>
+<p>냉장고도 없었고, 대형마트도 없었으며, 스마트폰으로 밤에 주문하면 다음 날 아침 물건이 도착하는 서비스도 없거든요.</p>
+<p>필요한 물건이 있으면 직접 시장에 가야 했어요.</p>
+<p>시장에서는 식료품뿐만 아니라 새로운 소식도 얻을 수 있었죠.</p>
+<p>어느 마을에 무슨 일이 생겼는지, 왕이 새로운 정책을 발표했는지, 옆집 사람에게 어떤 일이 있었는지, 여러 이야기가 시장에서 오갔어요.</p>
+<p>요즘으로 치면 대형마트와 인터넷 쇼핑몰, 단체 채팅방이 한 장소에 모여 있었던 셈이에요.</p>
+<p>다만 중세에는 소문이 잘못된 정보인지 검색해서 확인하는 기능이 없었겠죠.</p>
+<p>누군가 광장에 나타나서 왕이 엄청난 세금을 걷을 거라고 외치면, 일단 집에 돌아가 지갑부터 확인했을지도 몰라요.</p>
+<p>오늘 시장에서는 마음에 드는 기념품을 천천히 구경해 보세요.</p>
+<p>물론 여행이 아직 끝난 게 아니니까 너무 신나서 용돈을 전부 사용하는 것은 추천하지 않아요.</p>
+<p>예쁜 기념품은 프라하에 많지만, 여러분의 지갑은 하나뿐이니까요.</p>
+<p>점심시간에는 체코 전통 음식을 맛볼 예정이에요.</p>
+<p>체코 요리에는 고기와 감자, 빵이나 반죽으로 만든 곁들임 음식이 자주 등장해요.</p>
+<p>한국에서는 밥이 없으면 뭔가 식사를 제대로 하지 않은 것 같다고 느끼기도 하는데, 체코에서는 빵이나 크네들리키 같은 음식이 그 역할을 해요.</p>
+<p>낯선 음식이 나오더라도 한 번쯤 도전해 보세요.</p>
+<p>여행의 좋은 추억은 멋진 풍경에서만 만들어지는 게 아니거든요.</p>
+<p>가끔은 생각지도 못하게 맛있었던 음식이나, 모두가 한입씩 먹어보고 조용히 내려놓았던 음식도 오랫동안 기억에 남아요.</p>
+<p>식사를 마치면 화약탑과 시민회관으로 이동할 거예요.</p>
+<p>화약탑은 프라하의 오래된 성문 중 하나예요.</p>
+<p>중세 시대의 도시에는 성벽과 성문이 있었어요.</p>
+<p>외부의 위험으로부터 도시를 지키고, 사람들이 드나드는 길을 관리하기 위해서였죠.</p>
+<p>오늘날에는 자동차나 지하철을 타고 도시로 자유롭게 들어갈 수 있지만, 예전에는 성문이 아주 중요한 출입구였어요.</p>
+<p>여러분이 중세의 프라하에 살았다면, 밤늦게 놀다가 성문이 닫히기 전에 돌아오기 위해 상당히 서둘러야 했을지도 몰라요.</p>
+<p>현대에는 늦게 귀가하면 가족에게 잔소리를 듣지만, 중세에는 아예 도시 밖에서 밤을 보내야 할 수도 있었으니까요.</p>
+<p>화약탑 옆에는 분위기가 전혀 다른 시민회관이 있어요.</p>
+<p>서로 다른 시대에 만들어진 두 건축물을 나란히 비교해 보면 건축 양식이 얼마나 달라졌는지 자연스럽게 느낄 수 있을 거예요.</p>
+<p>그리고 오후에는 따뜻한 쇼핑몰에서 자유시간을 보낼 예정이에요.</p>
+<p>역사 공부도 중요하지만, 추운 겨울에 하루 종일 돌로 만든 건물만 바라보면 나중에는 사람도 돌처럼 굳어버릴 수 있잖아요.</p>
+<p>따뜻한 음료도 마시고, 마음에 드는 물건도 구경하면서 여유를 즐겨보세요.</p>
+<p>오늘의 마지막은 특별한 저녁 식사예요.</p>
+<p>무려 중세 시대를 테마로 한 식당에 방문할 거예요.</p>
+<p>어두운 조명과 중세 분위기의 실내, 그리고 다양한 공연을 즐기면서 마치 수백 년 전의 선술집으로 시간 여행을 떠나는 듯한 경험을 할 수 있을 거예요.</p>
+<p>물론 진짜 중세 시대의 생활을 그대로 체험하는 것은 아니에요.</p>
+<p>다행히 저녁을 먹고 나면 따뜻한 호텔로 돌아가 샤워도 하고, 편안한 침대에서 잠을 잘 수 있으니까요.</p>
+<p>중세 시대의 분위기는 즐기되, 중세 시대의 불편함까지 가져올 필요는 없겠죠?</p>
+<p>자, 이제 오늘의 프라하 여행을 시작할 시간이에요.</p>
+<p>거리를 걸으면서 건물의 지붕도 올려다보고, 오래된 간판도 찾아보고, 사람들이 어떤 모습으로 살아가는지도 살펴보세요.</p>
+<p>유명한 관광지에 도착하는 것만큼이나 그곳으로 가는 길에서 발견하는 작은 풍경도 소중하답니다.</p>
+<p>그리고 기억하세요.</p>
+<p>여행의 목적은 관광지를 가장 많이 방문한 가족이 되는 것이 아니에요.</p>
+<p>함께 웃고, 맛있는 것을 먹고, 새로운 세상을 발견하는 것이 진짜 목적이에요.</p>
+<p>추우면 잠깐 쉬어가고, 재미있는 곳에서는 조금 더 머물러도 괜찮아요.</p>
+<p>700년이나 기다려 준 프라하인데, 우리에게 몇 분 정도는 더 기다려 줄 수 있겠죠?</p>
+<p>그럼 오늘도 즐겁고 행복한 여행을 시작해 볼까요?</p>
+<p>첫 번째 목적지, 바츨라프 광장으로 출발합니다!</p>
+  </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/prague-day3-intro.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(Math.round(audio.duration)).padStart(5, '0');
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '프라하 3일차 인트로 · 신시가지(노베 므네스토)와 사람들',
+        artist: '2027 유럽 가족여행 오디오 가이드 · 약 9분 37초',
+        album: '프라하 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-prague-day3-intro-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-prague-day3-intro-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
