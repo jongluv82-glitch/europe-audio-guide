@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>중세 시대의 만찬 · 우 파보우카 선술집과 600년 전 식탁 · 프라하 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="프라하 중세 시대의 만찬 오디오 가이드. 우 파보우카 선술집과 600년 전 식탁. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="중세 시대의 만찬">
+<link rel="icon" type="image/png" href="images/cover-prague-medieval-dinner-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon-prague-medieval-dinner.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-prague-medieval-dinner-512.png" alt="중세 시대의 만찬 · 우 파보우카 선술집과 600년 전 식탁">
+    <div>
+      <p class="eyebrow">PRAGUE · 체코</p>
+      <h1>중세 시대의 만찬 · 우 파보우카 선술집과 600년 전 식탁</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 11분 35초</p>
+    </div>
+  </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/prague-medieval-dinner.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fprague-medieval-dinner.html;end">Chrome으로 열기</a>
+  </div>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">11:35</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="694.63" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <p class="mp3-row"><a href="audio/prague-medieval-dinner.mp3" download="프라하_중세_시대의_만찬_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>자, 여러분! 오늘 하루 프라하 여행은 즐거우셨나요?</p>
+<p>이제 저녁 식사를 하러 갈 시간이에요.</p>
+<p>그런데 오늘 방문할 식당은 조금 특별해요.</p>
+<p>우리가 찾아갈 곳은 우 파보우카라는 중세 시대 테마 식당이에요.</p>
+<p>체코어로 파보우크는 거미라는 뜻이에요.</p>
+<p>식당 이름을 우리말로 표현하면 거미네 선술집 정도가 되겠네요.</p>
+<p>물론 거미를 요리해서 판매한다는 뜻은 아니니까 안심하세요.</p>
+<p>오늘 저녁 메뉴는 돼지고기입니다.</p>
+<p>식당에 들어가면 어두운 조명과 오래된 분위기의 돌벽, 나무로 만든 가구 등이 여러분을 맞이할 거예요.</p>
+<p>마치 수백 년 전 유럽의 선술집으로 들어가는 듯한 느낌을 받을 수 있답니다.</p>
+<p>그렇다면 실제 중세 시대의 사람들은 어떤 음식을 먹고, 어떻게 식사를 했을까요?</p>
+<p>오늘은 그 시절의 식탁으로 시간 여행을 떠나 볼게요.</p>
+<p>먼저 여러분이 지금으로부터 600년 전 프라하에 살고 있다고 상상해 보세요.</p>
+<p>저녁시간이 되었는데 배가 고파요.</p>
+<p>냉장고 문을 열어 볼까요?</p>
+<p>아, 냉장고가 없습니다.</p>
+<p>전자레인지에 음식을 데워 먹을까요?</p>
+<p>전자레인지도 없습니다.</p>
+<p>그렇다면 치킨을 배달시킬까요?</p>
+<p>전화기가 없습니다.</p>
+<p>결국 직접 음식을 준비하거나 만들어 주는 사람을 찾아가야 해요.</p>
+<p>지금까지는 중세 시대에 태어나도 나쁘지 않을 것 같다고 생각했는데, 슬슬 현대 사회가 그리워지기 시작하죠?</p>
+<p>중세 시대의 음식은 사람의 신분과 경제적인 형편에 따라 크게 달랐어요.</p>
+<p>왕과 귀족들은 중요한 연회에서 다양한 고기와 생선, 향신료를 사용한 요리를 즐길 수 있었어요.</p>
+<p>반면 평범한 농민들의 식탁에는 빵, 곡물죽, 채소, 콩류 등이 자주 올라왔죠.</p>
+<p>농민들이 고기를 전혀 먹지 않았던 것은 아니지만, 오늘날처럼 마음만 먹으면 마트에 가서 원하는 고기를 사 먹을 수 있는 환경은 아니었어요.</p>
+<p>상상해 보면 왕실의 연회는 가족들이 명절에 한 상 가득 차려 놓고 먹는 식사보다도 훨씬 규모가 큰 행사가 될 수 있었어요.</p>
+<p>다만 음식을 준비하는 주방에서는 그만큼 많은 사람이 정신없이 일해야 했겠죠.</p>
+<p>그 시절에는 가스레인지도 없고 전기밥솥도 없었으니까요.</p>
+<p>고기를 굽는 데에도 장작과 불이 필요했고, 온도를 조절하려면 불의 상태를 계속 살펴야 했어요.</p>
+<p>요리사가 잠깐 다른 일을 하다가 돌아왔더니 귀족에게 제공할 고기가 까맣게 타 있었다면 어떨까요?</p>
+<p>탄 부분을 잘라내고 바삭하게 구운 특별 요리라고 소개하기에는 손님이 조금 무서운 분들이었을 것 같네요.</p>
+<p>요리하는 기술뿐만 아니라 위기 대처 능력도 아주 중요했겠어요.</p>
+<p>당시 부유한 사람들은 다양한 향신료를 사용해 자신의 부를 보여주기도 했어요.</p>
+<p>후추, 계피, 생강, 육두구, 사프란 같은 향신료는 먼 지역에서 운반되어 오는 경우가 많았고, 종류에 따라 상당히 비쌌거든요.</p>
+<p>우리는 지금 식당에 가면 테이블 위에 놓인 후추통을 별생각 없이 흔들기도 하잖아요.</p>
+<p>중세의 어떤 부유한 가정에서는 값비싼 향신료를 사용하는 것 자체가 재력을 과시하는 방법이 될 수 있었어요.</p>
+<p>당시의 손님이 음식에 계피를 넣은 것을 보고 우와, 이 집은 돈이 정말 많은가 봐 하고 생각했을지도 몰라요.</p>
+<p>요즘으로 치면 친구가 비싼 명품 가방을 자랑하는 대신 접시에 후추와 계피를 뿌리며 자랑하는 모습과 비슷하겠네요.</p>
+<p>그런데 중세의 식탁에서 우리가 가장 낯설게 느낄 만한 것은 음식 자체보다 식사하는 방법일 수도 있어요.</p>
+<p>우리는 식당에서 숟가락, 젓가락, 포크, 나이프 등을 자연스럽게 사용하죠.</p>
+<p>하지만 중세 서유럽에서는 식사용 포크가 지금처럼 일반적으로 사용되지 않았어요.</p>
+<p>많은 음식은 손으로 집어 먹었고, 수프나 묽은 음식은 숟가락을 사용했어요.</p>
+<p>칼도 중요한 식사 도구였답니다.</p>
+<p>손님이 개인용 칼을 직접 가지고 와 음식에 사용하는 경우도 있었어요.</p>
+<p>지금 식당 예약을 할 때는 인원수를 확인하고 알레르기가 있는지 물어보는데, 중세 시대의 어떤 연회에서는 자기 식사 도구를 챙겼는지도 중요했겠네요.</p>
+<p>만약 식당에 도착해서 포크가 없다고 불평했다면 주변 사람들이 이상한 눈으로 쳐다봤을지도 몰라요.</p>
+<p>손이 두 개나 있는데 왜 이렇게 까다로운 도구를 찾느냐고 생각했을 수도 있죠.</p>
+<p>그렇다고 아무렇게나 손으로 음식을 움켜쥐고 먹었던 것은 아니에요.</p>
+<p>귀족들의 식사에는 나름대로 엄격한 예절이 있었어요.</p>
+<p>식사 전에 손을 씻고, 다른 사람과 함께 먹는 음식을 배려하는 것이 중요했어요.</p>
+<p>손으로 먹더라도 사용하는 손가락이나 음식을 집는 방법에 관한 예절이 존재했답니다.</p>
+<p>여러분이 깨끗한 손으로 치킨을 먹는 것과, 양손에 닭다리를 하나씩 쥐고 주변 사람의 몫까지 빠르게 먹어 치우는 것은 분명 다른 이야기잖아요?</p>
+<p>중세 시대에도 식사 예절을 지키지 않으면 좋은 평가를 받기 어려웠을 거예요.</p>
+<p>또 재미있는 점은 딱딱한 빵을 접시처럼 사용하기도 했다는 사실이에요.</p>
+<p>두껍게 자른 빵 위에 고기와 음식을 올려놓는 방식이었어요.</p>
+<p>그러면 빵이 고기에서 나온 육즙이나 소스를 흡수하겠죠.</p>
+<p>이것을 트렌처라고 불러요.</p>
+<p>요즘에는 이런 방식으로 음식을 제공하면 친환경 식기라고 광고할 수도 있겠네요.</p>
+<p>접시를 설거지할 필요가 없으니 말이에요.</p>
+<p>대신 집에서 식사를 마친 뒤 접시까지 먹어 버렸다고 자랑하면 가족들은 조금 황당해하겠지만요.</p>
+<p>중세 시대에는 음식뿐만 아니라 음료도 중요한 식사의 일부였어요.</p>
+<p>유럽의 지역과 계층에 따라 물과 맥주, 와인 등이 소비되었어요.</p>
+<p>특히 체코에는 오랜 맥주 양조 전통이 있어요.</p>
+<p>맥주를 만들 때 필요한 주요 재료는 물, 맥아, 홉, 효모 등이에요.</p>
+<p>맥아는 보리 같은 곡물을 발아시켜 만든 재료이고, 홉은 맥주에 특유의 향과 쌉쌀한 맛을 더해 줘요.</p>
+<p>효모는 발효를 일으키는 중요한 역할을 하죠.</p>
+<p>사실 맥주 한 잔에도 농업과 화학, 생물학이 숨어 있는 셈이에요.</p>
+<p>어른들이 맥주를 마시면서 체코의 발효 기술을 연구하고 있다고 주장할 수도 있겠네요.</p>
+<p>물론 연구는 언제나 적당히 해야 해요.</p>
+<p>오늘 저녁에는 무알코올 음료도 제공되니까 청소년들은 맛있는 음료와 함께 공연을 즐기면 된답니다.</p>
+<p>이제 오늘의 식사 메뉴를 알아볼까요?</p>
+<p>우리가 예약한 식사는 돼지고기를 중심으로 구성된 다섯 가지 코스 요리예요.</p>
+<p>먼저 훈제 오리고기와 칠면조 가슴살을 사용한 전채 요리가 나올 예정이에요.</p>
+<p>전채 요리는 본격적인 식사가 시작되기 전에 입맛을 돋우는 역할을 해요.</p>
+<p>쉽게 말하면 배에게 이제부터 중요한 행사가 시작된다고 미리 알려주는 음식이에요.</p>
+<p>그다음에는 체코식 감자 수프가 나올 예정이에요.</p>
+<p>추운 겨울에 따뜻한 수프를 먹으면 몸도 따뜻해지고 여행의 피로도 잠시 잊을 수 있겠죠.</p>
+<p>감자는 오늘날 유럽의 대표적인 식재료이지만, 여기서 역사적으로 재미있는 사실이 있어요.</p>
+<p>감자는 원래 남아메리카에서 재배되던 작물이에요.</p>
+<p>유럽에는 아메리카 대륙과의 교류가 이루어진 이후 들어왔고, 여러 지역에서 시간이 지나며 널리 보급되었답니다.</p>
+<p>그러니 중세 시대를 테마로 한 식당이라고 해서 제공되는 모든 요리가 600년 전의 원래 모습 그대로라는 뜻은 아니에요.</p>
+<p>오늘 식사는 역사적 분위기와 현대 체코 요리를 함께 즐기는 체험이라고 생각하면 정확해요.</p>
+<p>그다음에는 시금치와 마늘을 넣은 체코식 팬케이크를 활용한 따뜻한 전채 요리가 나올 예정이에요.</p>
+<p>팬케이크라고 해서 달콤한 메이플 시럽을 기대하면 조금 놀랄 수도 있어요.</p>
+<p>유럽에는 달콤한 팬케이크뿐만 아니라 감자나 채소, 고기를 이용한 짭짤한 팬케이크 요리도 많거든요.</p>
+<p>우리나라의 부침개를 떠올리면 이해하기 쉬워요.</p>
+<p>그리고 오늘의 주인공이 등장할 차례입니다.</p>
+<p>오랜 시간 숙성하고 구운 돼지고기 요리예요.</p>
+<p>예약 정보에는 12시간 숙성 구운 돼지고기로 안내되어 있어요.</p>
+<p>고기를 오랜 시간 준비하고 조리하면 육질과 풍미가 달라질 수 있어요.</p>
+<p>우리 가족이 오늘 여행을 준비하며 열심히 걸어 다닌 것처럼, 저녁 식탁에 올라올 돼지고기도 긴 준비 과정을 마치고 여러분을 기다리고 있는 셈이죠.</p>
+<p>그러니 맛있게 드시기 바랍니다.</p>
+<p>마지막으로 홈메이드 케이크가 디저트로 나올 예정이에요.</p>
+<p>배가 불러서 더 이상 먹을 수 없다고 말하던 사람도 디저트가 등장하면 갑자기 새로운 위장이 생기기도 한답니다.</p>
+<p>과학적으로 위장이 하나 더 생기는 것은 아니지만, 맛있는 케이크 앞에서 마음이 바뀌는 현상은 전 세계적으로 관찰할 수 있죠.</p>
+<p>하지만 오늘 식사의 가장 특별한 점은 음식만이 아니에요.</p>
+<p>식사하는 동안 중세 분위기의 여러 공연이 펼쳐질 예정이에요.</p>
+<p>악기를 연주하는 사람들, 춤을 추는 사람들, 검술 공연이나 저글링 같은 볼거리를 만날 수 있어요.</p>
+<p>실제 중세의 귀족 연회에서도 음악과 춤, 이야기와 다양한 오락이 중요한 역할을 했어요.</p>
+<p>텔레비전도 없었고 스마트폰도 없었으니, 식사하면서 화면을 바라보는 사람은 없었겠죠.</p>
+<p>대신 공연자들이 직접 등장해 사람들을 즐겁게 해주었어요.</p>
+<p>요즘 식당에서는 가족 네 명이 함께 앉아 있어도 모두 자기 스마트폰을 보고 있는 모습이 종종 보이는데, 오늘 저녁만큼은 공연을 바라보며 함께 웃어보는 것도 좋겠어요.</p>
+<p>공연이 진행되는 동안에는 소리가 크거나 불꽃이 등장할 수도 있으니 직원들의 안내를 잘 따라 주세요.</p>
+<p>공연자들은 숙련된 사람들이지만, 관객이 갑자기 참여하고 싶다는 마음으로 자리에서 뛰어나가면 곤란하겠죠.</p>
+<p>중세 기사가 멋있어 보인다고 해도 오늘 당장 기사 자격증을 취득할 필요는 없답니다.</p>
+<p>그리고 마지막으로 오늘 저녁에는 중세 시대의 분위기를 마음껏 즐겨보세요.</p>
+<p>우리는 오늘 아침부터 왕이 행차했던 광장과 오래된 시장을 구경하고, 중세 성문과 근대 시민회관까지 만나 보았어요.</p>
+<p>이제 그 역사 속 사람들이 먹고 즐겼던 문화에서 영감을 받은 특별한 식사까지 경험하게 됩니다.</p>
+<p>하지만 우리가 경험하는 것은 중세 시대의 즐거운 부분이에요.</p>
+<p>그 시대의 불편한 위생 환경, 힘든 노동, 부족한 의료 기술까지 체험하지 않아도 된다는 사실에 감사해야겠죠.</p>
+<p>식사가 끝나면 차량을 타고 따뜻한 호텔로 돌아갈 수 있고, 뜨거운 물로 샤워하고 편안한 침대에서 잘 수 있으니까요.</p>
+<p>역시 현대 문명도 꽤 훌륭하네요.</p>
+<p>자, 그럼 오늘도 함께 여행하느라 고생 많으셨어요.</p>
+<p>지금부터는 역사 공부를 잠시 내려놓고 가족과 함께 맛있는 식사와 멋진 공연을 즐겨보세요.</p>
+<p>영화 속 중세 시대의 주인공이 된 기분으로 말이에요.</p>
+<p>체코에서는 식사할 때 도브로우 후트라고 말하기도 해요.</p>
+<p>우리말로 하면 맛있게 드세요라는 뜻이에요.</p>
+<p>도브로우 후트!</p>
+<p>모두 즐겁고 맛있는 저녁 식사 되세요!</p>
+  </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/prague-medieval-dinner.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(Math.round(audio.duration)).padStart(5, '0');
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '중세 시대의 만찬 · 우 파보우카 선술집과 600년 전 식탁',
+        artist: '2027 유럽 가족여행 오디오 가이드 · 약 11분 35초',
+        album: '프라하 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-prague-medieval-dinner-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-prague-medieval-dinner-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
