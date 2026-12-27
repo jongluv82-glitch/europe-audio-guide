@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>성 야고보 성당 · 92m 첨탑과 성당 외벽의 비밀 · 브르노 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="브르노 성 야고보 성당 오디오 가이드. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="성 야고보 성당">
+<link rel="icon" type="image/png" href="images/cover-st-james-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon-st-james.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-st-james-512.png" alt="브르노 성 야고보 성당">
+    <div>
+      <p class="eyebrow">BRNO · 체코</p>
+      <h1>성 야고보 성당 · 92m 첨탑과 성당 외벽의 비밀</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 11분 2초</p>
+    </div>
+  </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/brno-st-james.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fbrno-st-james.html;end">Chrome으로 열기</a>
+  </div>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">11:02</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="661.64" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <p class="mp3-row"><a href="audio/brno-st-james.mp3" download="브르노_성_야고보_성당_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>자, 여러분! 따뜻한 음료는 맛있게 드셨나요?</p>
+<p>이제 브르노의 또 다른 유명한 성당인 성 야고보 성당에 도착했어요.</p>
+<p>그런데 이번 관광에서는 조금 특별한 임무를 드릴게요.</p>
+<p>지금부터 여러분은 성당 외벽에서 엉덩이를 찾아야 해요.</p>
+<p>제가 관광지를 잘못 안내하고 있는 것이 아니에요.</p>
+<p>정식 관광 명소가 맞아요.</p>
+<p>유럽까지 비행기를 타고 와서 성당에 붙어 있는 엉덩이를 찾게 될 줄은 아무도 예상하지 못하셨겠죠?</p>
+<p>일단 찾는 것은 잠시 뒤로 미루고 성당 전체를 먼저 살펴볼게요.</p>
+<p>성 야고보 성당의 역사는 13세기까지 거슬러 올라가요.</p>
+<p>현재의 건물은 주로 15세기와 16세기에 걸쳐 만들어진 후기 고딕 양식의 성당이에요.</p>
+<p>높이 약 92미터의 첨탑이 인상적인 건축물이죠.</p>
+<p>아까 방문했던 성 베드로와 바울 대성당의 첨탑은 약 84미터였어요.</p>
+<p>그런데 이곳은 약 92미터예요.</p>
+<p>숫자만 놓고 보면 성 야고보 성당이 8미터 정도 더 높아요.</p>
+<p>다만 성 베드로와 바울 대성당은 높은 언덕 위에 자리 잡고 있어 도시 전체에서 더욱 웅장하게 보이기도 해요.</p>
+<p>건물 자체의 키는 성 야고보 성당이 더 크지만, 성 베드로와 바울 대성당은 높은 곳에 올라가 있는 거죠.</p>
+<p>키가 작은 사람이 높은 구두를 신고 등장한 것과 비슷하다고 생각하시면 돼요.</p>
+<p>그런데 재미있게도 이 두 성당의 경쟁에 관한 전설이 전해져요.</p>
+<p>그리고 그 전설의 핵심에 바로 엉덩이가 등장해요.</p>
+<p>먼저 당시 브르노의 상황을 알아볼게요.</p>
+<p>중세 브르노에는 체코어를 사용하는 주민뿐만 아니라 독일어를 사용하는 상인과 장인들도 많이 살았어요.</p>
+<p>유럽의 여러 도시를 연결하는 교역이 발전하면서 다양한 지역의 사람들이 모여들었어요.</p>
+<p>성 야고보 성당은 역사적으로 독일어를 사용하는 주민들과 깊은 관련이 있었어요.</p>
+<p>당시에는 성당이 단순히 예배를 드리는 장소만은 아니었어요.</p>
+<p>자신이 속한 공동체의 부유함과 위상을 보여주는 건축물이기도 했어요.</p>
+<p>우리 동네 성당이 더 크고, 더 높고, 더 아름답다는 것은 상당한 자랑거리였어요.</p>
+<p>요즘으로 치면 서로 다른 동네에서 아파트 층수와 커뮤니티 시설을 자랑하는 것과 조금 비슷해요.</p>
+<p>다만 중세시대에는 자랑을 한번 하려면 건물을 수십 년 동안 지어야 했어요.</p>
+<p>전설에 따르면 성 야고보 성당과 페트로프 언덕의 성당을 건축하던 사람들 사이에도 경쟁이 있었다고 해요.</p>
+<p>그리고 성 야고보 성당의 건축에 참여했던 석공이 상대편에 대한 불만을 아주 독특한 방식으로 표현했다고 전해져요.</p>
+<p>자, 여기서 문제를 하나 드릴게요.</p>
+<p>중세시대에 상대방에게 불만이 있을 때 사용할 수 있는 방법은 무엇이었을까요?</p>
+<p>첫 번째, 직접 찾아가서 따진다.</p>
+<p>두 번째, 편지를 보내 항의한다.</p>
+<p>세 번째, 돌로 엉덩이를 조각해서 건물 외벽에 붙여 놓는다.</p>
+<p>정답은 세 번째예요.</p>
+<p>보통 사람이라면 첫 번째나 두 번째를 선택했을 텐데, 이 석공은 역사에 이름을 남기는 방법을 선택한 모양이에요.</p>
+<p>성당 외벽에는 몸을 구부리고 엉덩이를 드러낸 작은 인물 조각상이 있어요.</p>
+<p>현지에서는 이 조각상을 무례한 작은 남자라는 뜻의 이름으로 부르기도 해요.</p>
+<p>그리고 그 엉덩이가 성 베드로와 바울 대성당 방향을 향하고 있다는 전설이 전해져요.</p>
+<p>쉽게 말하면 상대방 성당을 향해 수백 년 동안 엉덩이를 보여주고 있는 거예요.</p>
+<p>한 번의 장난이 너무 오래 지속되고 있죠.</p>
+<p>상대방에게 화가 나더라도 보통 며칠이면 감정이 풀리잖아요?</p>
+<p>그런데 이쪽은 500년째 사과할 생각이 없는 것 같아요.</p>
+<p>물론 실제로 두 성당의 경쟁 때문에 이 조각상을 만들었다는 역사적 증거는 확실하지 않아요.</p>
+<p>조각상의 존재는 사실이지만, 제작 의도에 관한 이야기는 전설이에요.</p>
+<p>중세 유럽의 종교 건축물에는 익살스럽거나 기괴한 인물, 동물, 괴물의 모습을 표현한 조각들이 종종 등장해요.</p>
+<p>당시 석공들이 인간의 욕망과 어리석음을 표현하거나 풍자적인 장식을 남기는 경우도 있었어요.</p>
+<p>그러니까 반드시 상대방에게 화가 나서 엉덩이를 만들었다고 단정할 수는 없어요.</p>
+<p>하지만 관광객 입장에서는 성당끼리 경쟁하다가 엉덩이를 만들어 놓았다는 이야기가 훨씬 기억에 잘 남죠.</p>
+<p>자, 이제 성당 외벽을 살펴보세요.</p>
+<p>조각상이 생각보다 작고 높은 곳에 있어서 한눈에 발견하기 어려울 수 있어요.</p>
+<p>스마트폰 카메라의 확대 기능을 이용하면 도움이 될 거예요.</p>
+<p>이번 관광에서 가장 먼저 엉덩이를 발견한 분에게는 브르노 엉덩이 탐색 전문가라는 명예로운 직함을 드리겠습니다.</p>
+<p>물론 자격증은 발급되지 않아요.</p>
+<p>그리고 한국에 돌아가서 이력서에 적는 것도 권장하지 않아요.</p>
+<p>그런데 자세히 살펴보면 조각상의 형태가 단순하지 않아서 두 인물이 함께 표현된 것으로 해석되기도 해요.</p>
+<p>그러니 실제 모습을 확대해서 관찰해 보세요.</p>
+<p>다만 사진첩을 정리할 때 조심하세요.</p>
+<p>유럽 여행 사진 사이에 엉덩이만 확대해서 찍은 사진이 여러 장 있으면 나중에 본인도 왜 찍었는지 당황할 수 있거든요.</p>
+<p>자, 이제 조금 진지한 이야기로 넘어가 볼게요.</p>
+<p>이 성당에는 브르노 역사에서 매우 중요한 인물이 잠들어 있어요.</p>
+<p>루이 라두이 드 수슈라는 사람이에요.</p>
+<p>어디서 많이 들어본 이름이죠?</p>
+<p>아까 성 베드로와 바울 대성당에서 소개했던 인물이에요.</p>
+<p>1645년 스웨덴군의 포위 당시 브르노의 방어를 지휘했던 프랑스 출신의 군인이에요.</p>
+<p>이 사람은 1608년 프랑스에서 태어났어요.</p>
+<p>당시 유럽은 종교적 갈등과 전쟁이 끊이지 않던 시대였어요.</p>
+<p>그는 여러 군사적 경험을 쌓은 뒤 합스부르크 왕가를 위해 복무했어요.</p>
+<p>그리고 브르노 방어를 성공적으로 이끌면서 도시의 역사에 중요한 인물로 남게 되었어요.</p>
+<p>그는 1682년에 세상을 떠났고, 이 성 야고보 성당에 묻혔어요.</p>
+<p>브르노 시민들에게는 도시를 지켜낸 영웅 가운데 한 사람이에요.</p>
+<p>성당 내부에서는 그의 무덤과 기념물을 볼 수 있어요.</p>
+<p>그런데 오늘 우리는 이 인물과 관련된 장소를 여러 번 방문하고 있어요.</p>
+<p>대성당에서는 오전 11시의 종소리 이야기를 들었고, 자유광장에서는 그 승리를 기념하는 시계를 보았어요.</p>
+<p>그리고 지금은 당시 방어를 지휘했던 사람이 잠들어 있는 성당에 와 있어요.</p>
+<p>따로 떨어져 있는 관광 명소들이 사실은 하나의 역사적인 사건으로 연결되어 있는 거예요.</p>
+<p>이제 성당 내부로 들어갈 수 있다면 높은 천장을 바라봐 주세요.</p>
+<p>뾰족한 아치와 천장에 연결된 석조 구조물이 눈에 들어올 거예요.</p>
+<p>고딕 건축의 특징 가운데 하나는 건물의 높이를 강조한다는 것이에요.</p>
+<p>높은 기둥과 천장, 길게 뻗은 창문을 통해 사람들의 시선이 자연스럽게 위쪽으로 향하도록 만들었어요.</p>
+<p>신에게 가까이 다가가고자 하는 종교적인 의미도 담겨 있어요.</p>
+<p>그런데 당시 사람들은 현대적인 건설 장비 없이 이런 건물을 만들었어요.</p>
+<p>타워크레인도 없고, 전동공구도 없었어요.</p>
+<p>컴퓨터로 건축물의 구조를 계산할 수도 없었어요.</p>
+<p>장인들은 경험과 기하학적 지식, 수작업을 통해 거대한 석조 건축물을 완성했어요.</p>
+<p>오늘날 우리가 몇 분 동안 구경하고 지나가는 기둥 하나에도 수많은 사람들의 노동과 기술이 담겨 있는 거예요.</p>
+<p>성당을 지었던 사람들 가운데에는 공사를 시작했지만 완성된 모습을 보지 못하고 세상을 떠난 사람들도 있었을 거예요.</p>
+<p>그런데 그 와중에 누군가는 엉덩이 조각을 만드는 데 자신의 귀중한 시간을 사용했어요.</p>
+<p>덕분에 500년 뒤 한국에서 온 관광객들이 스마트폰으로 그 엉덩이를 확대하고 있어요.</p>
+<p>역사라는 것은 정말 예측하기 어려운 것 같아요.</p>
+<p>자, 이제 성당 밖으로 나와 주변을 둘러볼게요.</p>
+<p>여러분이 지금 서 있는 이곳은 수백 년 동안 브르노 시민들이 살아온 공간이에요.</p>
+<p>사람들은 이 성당에서 세례를 받고, 결혼하고, 가족과 함께 기도했어요.</p>
+<p>그리고 생을 마친 뒤에는 성당 주변의 묘지에 묻히기도 했어요.</p>
+<p>중세시대 유럽에서는 성당 가까이에 묻히는 것이 종교적으로 의미 있는 일로 여겨졌어요.</p>
+<p>하지만 도시의 인구가 늘어나고 전염병과 전쟁이 반복되면서 심각한 문제가 발생했어요.</p>
+<p>묘지가 부족해진 거예요.</p>
+<p>성당 주변의 땅은 한정되어 있는데 새로운 매장 공간은 계속 필요했어요.</p>
+<p>그렇다면 당시 사람들은 이 문제를 어떻게 해결했을까요?</p>
+<p>여기서부터는 오늘 관광의 분위기가 조금 달라질 거예요.</p>
+<p>지금 여러분이 서 있는 성당 주변의 지하에는 엄청난 규모의 납골당이 숨어 있어요.</p>
+<p>그곳에는 약 5만 명에 달하는 사람들의 유해가 안치되어 있는 것으로 추정돼요.</p>
+<p>5천 명이 아니라 5만 명이에요.</p>
+<p>우리나라의 작은 도시 하나에 해당하는 인구가 성당 주변 지하에 잠들어 있는 셈이에요.</p>
+<p>놀라운 것은 이 공간의 존재가 현대에 들어와 다시 확인되었다는 점이에요.</p>
+<p>2001년, 성당 주변의 정비를 위한 조사 과정에서 오래된 지하 납골당이 발견되었어요.</p>
+<p>그리고 이후 정비 작업을 거쳐 일반인들에게 공개되었어요.</p>
+<p>오늘 우리는 바로 그곳으로 들어갈 예정이에요.</p>
+<p>지금까지 브르노의 역사에서 웃기고 황당한 이야기들을 많이 만나봤죠.</p>
+<p>하지만 다음 장소에서는 수백 년 전 평범한 사람들이 어떤 삶을 살았고, 어떤 어려움을 겪었는지 조금 더 깊이 생각해 보게 될 거예요.</p>
+<p>무섭게 느껴질 수도 있지만, 공포 체험을 위한 장소는 아니에요.</p>
+<p>과거 브르노 시민들의 삶과 죽음을 기억하는 역사적인 공간이에요.</p>
+<p>자, 마지막으로 성당 외벽을 한번 바라봐 주세요.</p>
+<p>높은 첨탑과 아름다운 고딕 건축, 도시를 지켜낸 영웅의 무덤, 그리고 엉뚱한 엉덩이 조각상까지.</p>
+<p>한 건물에 이렇게 다양한 이야기가 담겨 있어요.</p>
+<p>그리고 아직 이 성당의 가장 놀라운 비밀은 우리 발밑에 남아 있어요.</p>
+<p>이제 지하로 내려가 볼까요?</p>
+  </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/brno-st-james.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(audio.duration);
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '성 야고보 성당 · 92m 첨탑과 성당 외벽의 비밀',
+        artist: '2027 유럽 가족여행 오디오 가이드 · 약 11분 2초',
+        album: '브르노 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-st-james-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-st-james-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
