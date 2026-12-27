@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>브르노 여행 시작 · 역사와 매력 · 브르노 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="브르노 여행 시작·역사와 매력 오디오 가이드. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="브르노 여행 시작">
+<link rel="icon" type="image/png" href="images/cover-intro-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon-intro.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-intro-512.png" alt="브르노 여행 시작">
+    <div>
+      <p class="eyebrow">BRNO · 체코</p>
+      <h1>브르노 여행 시작 · 역사와 매력</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 9분 51초</p>
+    </div>
+  </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/brno-intro.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fbrno-intro.html;end">Chrome으로 열기</a>
+  </div>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">9:51</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="590.6" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <p class="mp3-row"><a href="audio/brno-intro.mp3" download="브르노_여행_인트로_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>안녕하세요, 여러분! 체코의 두 번째 도시, 브르노에 오신 것을 환영해요.</p>
+<p>점심 식사는 맛있게 하셨나요?</p>
+<p>이제부터 본격적으로 브르노의 역사를 만나러 가볼게요.</p>
+<p>먼저 브르노라는 이름부터 살펴볼까요?</p>
+<p>영어로는 비, 알, 엔, 오. 이렇게 네 글자인데, 모음이 하나밖에 없어요.</p>
+<p>체코어에는 우리나라 사람들이 발음하기 어려운 단어들이 꽤 많아요.</p>
+<p>여행 중에 현지 지명을 읽다가 혀에 쥐가 날 것 같으면 그냥 지도에 손가락으로 가리키셔도 돼요. 의사소통만 되면 성공이니까요.</p>
+<p>브르노는 체코의 남동부에 위치한 도시예요.</p>
+<p>체코는 역사적으로 크게 보헤미아, 모라비아, 그리고 체코령 실레시아라는 지역으로 나뉘어요.</p>
+<p>프라하가 보헤미아의 중심이라면, 브르노는 모라비아의 중심이에요.</p>
+<p>모라비아는 아름다운 시골 풍경과 포도밭, 와인으로 유명한 지역이에요.</p>
+<p>체코 하면 대부분 맥주를 떠올리시죠?</p>
+<p>그런데 모라비아에서는 와인도 상당히 유명해요.</p>
+<p>맥주를 마시려고 체코에 왔다가 와인까지 마시게 되는 곳이에요. 여행 예산을 세울 때 미처 예상하지 못했던 지출이 발생할 수도 있겠네요.</p>
+<p>그렇다면 브르노에는 언제부터 사람이 살기 시작했을까요?</p>
+<p>고고학적 발견에 따르면 이 지역에는 이미 석기시대부터 사람들이 살았어요.</p>
+<p>강이 흐르고 주변에 비옥한 평야와 언덕이 있어서 사람이 정착하기 좋은 환경이었거든요.</p>
+<p>지금처럼 수도꼭지를 틀면 물이 나오는 시대가 아니었기 때문에 강과 가까운 곳에 사는 것은 매우 중요했어요.</p>
+<p>물론 당시에는 강이 보이는 집이라고 해서 부동산 가격이 더 비쌌는지는 알 수 없어요.</p>
+<p>서기 1000년 무렵부터 이 지역에 중세 도시의 기반이 되는 정착지가 형성되었어요.</p>
+<p>그리고 1091년에는 브르노가 역사 기록에 등장해요.</p>
+<p>1243년에는 보헤미아의 왕 바츨라프 1세로부터 왕립 도시의 권리를 인정받았어요.</p>
+<p>우리나라 역사와 비교하면 고려시대에 해당하는 시기예요.</p>
+<p>당시 고려에서는 몽골의 침입으로 어려움을 겪고 있었고, 유럽에서는 중세의 도시들이 성장하고 있었어요.</p>
+<p>그렇다면 중세시대 브르노 사람들은 어떻게 살았을까요?</p>
+<p>지금처럼 도시 외곽에 대형 아파트 단지가 있는 것이 아니라 성벽으로 둘러싸인 도시 안에서 생활했어요.</p>
+<p>성문을 통해 사람들이 드나들었고, 도시 안에는 시장과 교회, 장인들의 작업장이 있었어요.</p>
+<p>대장장이는 쇠를 두드리고, 제빵사는 빵을 만들고, 상인들은 물건을 팔았어요.</p>
+<p>지금처럼 온라인으로 주문하고 다음 날 새벽에 배송받을 수 있는 시대가 아니었어요.</p>
+<p>필요한 물건이 있으면 직접 시장에 가야 했죠.</p>
+<p>물건을 주문했는데 상인이 다음 주에 가져다주겠다고 하면, 배송 조회도 못 하고 그냥 기다려야 했어요.</p>
+<p>요즘 사람들이 중세시대로 돌아가면 가장 먼저 불편해할 것 중 하나가 아닐까 싶어요.</p>
+<p>중세 도시의 집들은 대체로 지금보다 좁았고, 위생 환경도 좋지 않았어요.</p>
+<p>난방과 조명 역시 상당히 불편했어요.</p>
+<p>겨울에는 장작을 태워 추위를 견뎌야 했고, 밤에는 촛불이나 기름등에 의지했어요.</p>
+<p>지금 여러분은 따뜻한 패딩을 입고 관광하고 계시겠지만, 당시 사람들은 겨울을 무사히 보내는 것 자체가 중요한 일이었어요.</p>
+<p>따뜻한 호텔과 온수가 얼마나 고마운 존재인지 오늘 저녁에 다시 한번 느껴보세요.</p>
+<p>13세기에는 브르노의 언덕 위에 슈필베르크성이라는 중요한 건축물이 세워졌어요.</p>
+<p>처음에는 왕실의 성으로 사용됐지만, 이후에는 군사 요새가 되었고, 나중에는 악명 높은 감옥으로도 사용됐어요.</p>
+<p>처음에는 왕이 살던 곳인데 나중에는 죄수들이 살게 된 거예요.</p>
+<p>같은 건물인데 입주 자격이 완전히 달라진 셈이죠.</p>
+<p>브르노는 시간이 지나면서 모라비아의 중요한 정치적, 경제적 중심지로 성장했어요.</p>
+<p>하지만 도시의 역사에서 가장 유명한 사건은 1645년에 일어났어요.</p>
+<p>당시 유럽에서는 30년 전쟁이라는 대규모 전쟁이 벌어지고 있었어요.</p>
+<p>스웨덴군은 브르노를 포위했지만, 브르노는 약 넉 달 동안 버티며 도시를 지켜냈어요.</p>
+<p>이 사건은 오늘날까지 브르노 시민들의 자부심으로 남아 있어요.</p>
+<p>그리고 이 전쟁에는 아주 재미있는 종소리 전설이 전해져요.</p>
+<p>자세한 이야기는 잠시 후 방문할 대성당에서 들려드릴게요.</p>
+<p>지금 다 말씀드리면 다음 관광지에서 할 이야기가 없어지거든요.</p>
+<p>전쟁이 끝난 뒤 브르노는 다시 성장하기 시작했어요.</p>
+<p>특히 18세기 후반부터 직물 산업이 발달하면서 유럽의 중요한 산업 도시로 변해갔어요.</p>
+<p>양털과 실을 이용해 옷감을 생산하는 공장들이 들어섰고, 주변 지역의 많은 사람들이 일자리를 찾아 브르노로 이주했어요.</p>
+<p>19세기에는 영국의 대표적인 산업 도시 맨체스터에 빗대어 모라비아의 맨체스터라는 별명까지 얻었어요.</p>
+<p>1839년에는 오스트리아의 빈과 브르노를 연결하는 철도가 개통되었어요.</p>
+<p>철도가 생기기 전에는 사람과 물건을 주로 마차로 운송했어요.</p>
+<p>날씨가 나쁘거나 도로 상태가 좋지 않으면 이동 시간이 훨씬 길어졌죠.</p>
+<p>철도의 등장은 당시 사람들에게 엄청난 기술 혁신이었어요.</p>
+<p>여러분도 내일 브르노에서 빈으로 기차를 타고 이동하실 텐데요.</p>
+<p>약 200년 전 사람들이 처음 경험했던 교통 혁명의 혜택을 지금도 누리고 있는 셈이에요.</p>
+<p>물론 기차가 연착하면 200년 동안 기술이 얼마나 발전한 것인지 잠시 의심하게 될 수도 있어요.</p>
+<p>브르노에는 세계 과학사에서 빼놓을 수 없는 인물도 살았어요.</p>
+<p>바로 그레고어 멘델이에요.</p>
+<p>학교에서 우성과 열성, 완두콩의 유전 법칙을 배운 기억이 있으신가요?</p>
+<p>그 유전학의 기초를 마련한 사람이 바로 멘델이에요.</p>
+<p>멘델은 브르노의 수도원에서 생활하며 완두콩을 재배하고 연구했어요.</p>
+<p>완두콩의 색깔과 모양 같은 특징이 다음 세대로 어떻게 전달되는지 관찰했죠.</p>
+<p>수많은 식물을 재배하고 결과를 기록하는 작업을 여러 해 동안 반복했어요.</p>
+<p>그런데 당시에는 그의 연구가 얼마나 중요한지 제대로 인정받지 못했어요.</p>
+<p>멘델이 세상을 떠난 뒤에야 그의 연구가 다시 주목받으면서 현대 유전학의 중요한 토대가 되었어요.</p>
+<p>완두콩을 먹지 않고 그렇게 열심히 연구한 덕분에 인류가 유전의 비밀에 한 걸음 더 가까워진 거예요.</p>
+<p>그리고 브르노에는 전기 기술과 관련된 재미있는 역사도 있어요.</p>
+<p>1882년, 지금의 마헨 극장에 전기 조명이 설치되었어요.</p>
+<p>토머스 에디슨의 설계를 바탕으로 약 1,900개의 전구를 사용한 대규모 조명 시설이었어요.</p>
+<p>당시에는 극장에서 가스등을 사용하는 것이 일반적이었어요.</p>
+<p>가스등은 열이 많이 발생하고 화재 위험도 있었기 때문에 전기 조명의 도입은 매우 혁신적인 일이었어요.</p>
+<p>처음 전기 조명이 켜지는 모습을 본 사람들에게는 마치 마법처럼 느껴졌을 거예요.</p>
+<p>지금은 스마트폰 배터리가 10퍼센트만 남아도 불안해하는 시대지만, 불과 150년 전에는 전구 하나도 신기한 발명품이었던 거죠.</p>
+<p>20세기에 들어서면서 브르노는 여러 정치적 변화를 겪었어요.</p>
+<p>1918년에는 오스트리아·헝가리 제국이 해체되면서 새롭게 탄생한 체코슬로바키아의 도시가 되었어요.</p>
+<p>이후 제2차 세계대전과 공산주의 시대를 거쳤고, 1989년 벨벳 혁명을 통해 민주주의 체제로 전환되었어요.</p>
+<p>1993년에는 체코와 슬로바키아가 평화적으로 분리되면서 오늘날의 체코 공화국이 탄생했어요.</p>
+<p>이렇게 브르노는 중세 왕국과 제국, 전쟁, 산업혁명, 그리고 현대 민주주의 시대까지 모두 경험한 도시예요.</p>
+<p>오늘날에는 대학과 연구기관, 기술 기업들이 자리 잡은 과학기술 도시이기도 해요.</p>
+<p>프라하가 화려한 관광 도시라면 브르노는 대학생과 직장인들의 일상적인 분위기를 조금 더 가까이 느낄 수 있는 도시예요.</p>
+<p>자, 이제 주변 건물들을 한번 살펴보세요.</p>
+<p>오래된 석조 건축물 사이로 현대적인 상점과 카페가 들어서 있고, 도로 위에는 트램이 다니고 있어요.</p>
+<p>수백 년 전의 역사와 현대인의 일상이 같은 공간에 공존하고 있는 거예요.</p>
+<p>오늘 여러분은 이 도시에서 조금 이상한 것들을 만나게 될 거예요.</p>
+<p>악어를 용이라고 부르는 사람들.</p>
+<p>시간을 알아보기 어려운 시계.</p>
+<p>정오가 되기도 전에 정오를 알리는 종소리.</p>
+<p>그리고 일부러 삐뚤어지게 만들어진 첨탑까지.</p>
+<p>설명만 들어보면 도시 전체에 품질 검사가 필요한 것 같지만, 사실 하나하나 재미있는 역사와 전설이 담겨 있어요.</p>
+<p>이제 브르노의 대표적인 상징인 성 베드로와 바울 대성당으로 이동해 볼게요.</p>
+<p>높이 솟은 두 개의 첨탑이 보이기 시작하면 목적지에 가까워진 거예요.</p>
+<p>언덕길이 조금 힘들 수도 있지만, 정상에 올라가면 멋진 건축물과 풍경이 기다리고 있어요.</p>
+<p>그럼 브르노의 첫 번째 본격적인 관광을 시작해 볼까요?</p>
+    </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/brno-intro.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(Math.round(audio.duration));
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '브르노 여행 시작 · 역사와 매력',
+        artist: '2027 유럽 가족여행 오디오 가이드',
+        album: '브르노 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-intro-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-intro-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
