@@ -545,7 +545,7 @@
   function syncDuration() {
     if (isFinite(audio.duration) && audio.duration > 0) {
       seek.max = audio.duration;
-      durEl.textContent = fmt(audio.duration);
+      durEl.textContent = fmt(Math.round(audio.duration));
     }
   }
 
