@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>성 야고보 지하 납골당 · 5만 명의 시간과 기억 · 브르노 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="브르노 성 야고보 지하 납골당 오디오 가이드. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="성 야고보 지하 납골당">
+<link rel="icon" type="image/png" href="images/cover-ossuary-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon-ossuary.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-ossuary-512.png" alt="브르노 성 야고보 지하 납골당">
+    <div>
+      <p class="eyebrow">BRNO · 체코</p>
+      <h1>성 야고보 지하 납골당 · 5만 명의 시간과 기억</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 13분 39초</p>
+    </div>
+  </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/brno-ossuary.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fbrno-ossuary.html;end">Chrome으로 열기</a>
+  </div>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">13:39</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="819.25" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <p class="mp3-row"><a href="audio/brno-ossuary.mp3" download="브르노_성_야고보_지하_납골당_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>자, 여러분! 이제 오늘 브르노 관광의 마지막 목적지에 도착했어요.</p>
+<p>지금부터 들어갈 곳은 유럽에서도 손꼽히는 규모의 지하 납골당이에요.</p>
+<p>먼저 한 가지 알려드릴게요.</p>
+<p>안에서 보게 될 사람의 두개골과 뼈는 영화 촬영용 소품이 아니에요.</p>
+<p>모두 실제로 수백 년 전 이 도시에서 살아갔던 사람들의 유해예요.</p>
+<p>혹시 무서운 것을 싫어하시는 분이 계시다면 미리 마음의 준비를 해주세요.</p>
+<p>다만 귀신의 집처럼 갑자기 누군가 튀어나오는 곳은 아니에요.</p>
+<p>입장료를 받는다고 해서 해골들이 관광객을 놀라게 하는 아르바이트까지 하지는 않으니까요.</p>
+<p>자, 그럼 지하로 내려가 볼게요.</p>
+<p>이곳에는 약 5만 명에 달하는 사람들의 유해가 안치되어 있는 것으로 추정돼요.</p>
+<p>유럽에서는 프랑스 파리의 지하 납골당에 이어 두 번째로 큰 규모의 납골당으로 흔히 소개되는 곳이에요.</p>
+<p>5만 명이라는 숫자가 쉽게 와닿지 않으시죠?</p>
+<p>대형 축구 경기장의 관중석을 가득 채울 수 있는 인원이라고 생각해 보세요.</p>
+<p>그렇게 많은 사람이 이곳에 잠들어 있는 거예요.</p>
+<p>그런데 이상한 점이 하나 있어요.</p>
+<p>지상에는 평범한 성당과 광장이 있고, 시민들은 그 위에서 걸어 다니고 커피를 마시며 생활했어요.</p>
+<p>그런데 바로 그 아래에 수많은 사람의 유해가 있었던 거예요.</p>
+<p>이 거대한 지하 공간은 현대에 들어와 2001년 조사 과정에서 다시 확인되었어요.</p>
+<p>당시 성 야고보 성당 주변을 정비하기 위한 조사가 진행되고 있었어요.</p>
+<p>오래된 유럽 도시에서는 공사를 시작했다가 예상하지 못했던 유적이 발견되는 일이 종종 발생해요.</p>
+<p>도로를 정비하려고 땅을 팠는데 중세시대의 벽이 나오고, 건물을 지으려고 했는데 로마시대의 유물이 발견되기도 하죠.</p>
+<p>그런데 브르노에서는 무려 수만 명의 유해가 안치된 공간이 발견된 거예요.</p>
+<p>일반적인 공사 현장이라면 돌 하나만 나와도 일이 복잡해질 텐데, 여기서는 수백 년의 역사가 한꺼번에 나타난 셈이에요.</p>
+<p>발견 당시에는 많은 뼈가 지하 공간에 쌓여 있었고, 보존 상태와 안전 문제를 해결하기 위한 작업이 필요했어요.</p>
+<p>유해를 조사하고 정리하고, 지하 공간을 정비하는 과정이 이어졌어요.</p>
+<p>그리고 발견된 지 약 11년이 지난 2012년, 일반인에게 공개되었어요.</p>
+<p>자, 그런데 가장 궁금한 것이 있죠?</p>
+<p>도대체 왜 이렇게 많은 사람의 뼈를 한곳에 모아놓았을까요?</p>
+<p>혹시 이곳에서 엄청난 사건이 한 번에 발생했던 것일까요?</p>
+<p>그렇지는 않아요.</p>
+<p>이 공간을 이해하려면 중세 유럽의 장례 문화부터 알아야 해요.</p>
+<p>당시 기독교 사회에서는 성당 주변에 묻히는 것을 중요하게 생각했어요.</p>
+<p>신성한 장소 가까이에서 영원한 안식을 얻고자 했기 때문이에요.</p>
+<p>특히 도시 중심부에 있는 성당 주변의 묘지는 많은 사람이 묻히기를 희망하는 장소였어요.</p>
+<p>그런데 문제가 있었어요.</p>
+<p>도시는 계속 발전하고 인구는 늘어나는데, 성당 주변의 땅은 늘어나지 않았어요.</p>
+<p>중세시대의 도시는 성벽으로 둘러싸인 경우가 많았어요.</p>
+<p>성벽 안쪽에는 집도 지어야 하고, 시장도 만들어야 하고, 도로도 필요했어요.</p>
+<p>살아 있는 사람들도 공간이 부족한 상황에서 세상을 떠난 사람들을 위한 묘지까지 확보해야 했던 거예요.</p>
+<p>결국 묘지를 일정 기간 사용한 뒤 기존에 매장되었던 사람의 뼈를 수습하여 별도의 공간으로 옮기고, 그 자리에 새로운 사람을 매장하는 방식이 사용되었어요.</p>
+<p>이때 뼈를 옮겨 안치하는 장소가 바로 납골당이에요.</p>
+<p>오늘날 우리나라에서는 화장한 뒤 유골함에 안치하는 방식이 익숙하지만, 당시 유럽에서는 이렇게 뼈를 직접 수습해 보관하는 방식도 사용했어요.</p>
+<p>그러니까 이곳은 한 번의 사건으로 수만 명이 묻힌 장소가 아니라 오랜 세월에 걸쳐 여러 사람의 유해가 모인 공간이에요.</p>
+<p>그리고 그 가운데에는 전쟁과 전염병으로 세상을 떠난 사람들도 있었던 것으로 알려져 있어요.</p>
+<p>자, 여기서 잠시 17세기 브르노의 생활을 상상해 볼까요?</p>
+<p>아침에 일어나 물을 마시려고 해도 집 안에 수도꼭지가 없어요.</p>
+<p>화장실도 지금처럼 깨끗한 수세식 시설이 아니에요.</p>
+<p>겨울에는 집 안이 춥고, 여름에는 음식이 쉽게 상해요.</p>
+<p>몸이 아파도 현대적인 병원이나 항생제가 없어요.</p>
+<p>지금 같으면 병원에 가서 약을 처방받고 며칠 쉬면 회복될 수 있는 질환도 당시에는 생명을 위협할 수 있었어요.</p>
+<p>치아에 염증이 생기거나 작은 상처가 감염되는 것조차 심각한 문제가 될 수 있었어요.</p>
+<p>우리가 평소에 당연하게 사용하는 깨끗한 물과 비누, 냉장고, 의료시설이 당시 사람들에게는 존재하지 않거나 쉽게 이용할 수 없는 것들이었어요.</p>
+<p>중세 유럽에서 가장 두려운 질병 가운데 하나는 페스트였어요.</p>
+<p>흑사병이라고도 불리는 질병이죠.</p>
+<p>14세기에는 유럽 전역에서 대규모로 유행했고, 이후에도 여러 지역에서 반복적으로 발생했어요.</p>
+<p>브르노 역시 이러한 전염병의 영향을 받았어요.</p>
+<p>오늘 자유광장에서 보았던 높은 페스트 기념탑을 기억하시나요?</p>
+<p>그 기념탑은 전염병을 경험한 시민들의 신앙과 기억을 보여주는 건축물이었어요.</p>
+<p>그리고 지금 이곳에는 그러한 시대를 실제로 살아갔던 사람들의 유해가 남아 있어요.</p>
+<p>광장에서는 역사적인 사건을 기념하는 건축물을 보았다면, 여기서는 그 시대를 살았던 사람들의 흔적을 직접 마주하고 있는 거예요.</p>
+<p>그렇다면 당시 의사들은 전염병을 어떻게 이해했을까요?</p>
+<p>현대적인 세균 이론이 확립되기 전에는 질병이 나쁜 공기 때문에 발생한다고 생각하는 경우가 많았어요.</p>
+<p>그래서 향이 강한 약초나 향신료를 사용해 나쁜 공기를 막으려는 시도도 있었어요.</p>
+<p>유럽의 페스트 의사를 묘사한 그림을 보면 새의 부리처럼 길게 튀어나온 가면을 쓴 모습이 등장하기도 해요.</p>
+<p>그 부리 부분에 향기로운 약초 등을 넣었던 것으로 알려져 있어요.</p>
+<p>지금 보면 상당히 무서운 모습이지만, 당시에는 질병으로부터 자신을 보호하기 위한 방법 가운데 하나였어요.</p>
+<p>환자가 의사를 보고 오히려 더 놀랐을 것 같은 복장이죠.</p>
+<p>물론 그 가면이 모든 지역에서 모든 시대에 사용된 것은 아니에요.</p>
+<p>그리고 실제로 페스트를 효과적으로 치료할 수 있는 방법도 아니었어요.</p>
+<p>그만큼 당시 사람들은 질병의 원인을 이해하기 위해 다양한 방법을 시도했지만 의학적인 한계가 컸던 거예요.</p>
+<p>자, 이제 주변에 놓여 있는 뼈들을 살펴보세요.</p>
+<p>두개골과 길쭉한 뼈들이 정리되어 있는 모습을 볼 수 있어요.</p>
+<p>그런데 여기서 한 가지 생각해 볼 것이 있어요.</p>
+<p>이곳에 있는 사람들은 살아 있을 때 모두 다른 모습이었을 거예요.</p>
+<p>부유한 상인도 있었을 것이고, 평범한 노동자도 있었을 거예요.</p>
+<p>시장에 채소를 팔러 다니던 사람도 있었을 것이고, 성당을 짓던 장인도 있었겠죠.</p>
+<p>키가 큰 사람도 있었고, 작은 사람도 있었을 거예요.</p>
+<p>누군가는 자신의 외모를 자랑했을 수도 있고, 누군가는 머리카락이 빠지는 것을 걱정했을 수도 있어요.</p>
+<p>그런데 지금은 누구의 머리카락이 풍성했는지 알아볼 방법이 없어요.</p>
+<p>수백 년 동안 유지되는 헤어스타일은 아직 개발되지 않았거든요.</p>
+<p>이곳에서는 당시 사람들의 사회적 지위나 재산을 겉모습만으로 구분하기 어려워요.</p>
+<p>돈이 많았든 적었든, 유명했든 평범했든, 모두 한 시대를 살아간 사람들이라는 공통점이 남아 있어요.</p>
+<p>그리고 뼈는 역사 연구에서도 중요한 자료가 될 수 있어요.</p>
+<p>연구자들은 사람의 뼈와 치아를 분석해 당시의 영양 상태와 질병, 나이, 신체적인 특징 등을 조사할 수 있어요.</p>
+<p>뼈에 남아 있는 손상이나 변화는 그 사람이 살아가면서 겪었던 환경에 관한 단서를 제공하기도 해요.</p>
+<p>다만 뼈만 보고 그 사람의 모든 인생을 알아낼 수 있는 것은 아니에요.</p>
+<p>어떤 일을 했는지, 누구를 사랑했는지, 성격은 어땠는지까지 알아내기는 어렵죠.</p>
+<p>다행히도 뼈를 조사한다고 해서 생전에 했던 창피한 실수까지 밝혀지지는 않아요.</p>
+<p>그 정도의 사생활은 수백 년 뒤에도 보호되는 모양이에요.</p>
+<p>자, 이제 납골당 내부의 분위기에 집중해 보세요.</p>
+<p>조명은 일반적인 박물관보다 어둡고, 공간 전체가 차분하게 구성되어 있어요.</p>
+<p>이곳에서는 체코 작곡가 밀로시 슈테드론이 납골당을 위해 만든 음악도 사용되는 것으로 알려져 있어요.</p>
+<p>음악과 조명은 방문객들이 이곳을 단순히 무서운 장소가 아니라 추모와 사색의 공간으로 느낄 수 있도록 도와줘요.</p>
+<p>잠시 이어폰을 빼고 현장의 분위기를 직접 느껴보셔도 좋아요.</p>
+<p>그리고 다시 이야기를 이어갈게요.</p>
+<p>유럽에는 이곳 외에도 유명한 납골당이 여러 곳 있어요.</p>
+<p>프랑스 파리의 지하 납골당에는 수백만 명에 달하는 사람들의 유해가 안치되어 있어요.</p>
+<p>체코의 쿠트나호라에는 세들레츠 납골당이라는 유명한 장소가 있어요.</p>
+<p>그곳에서는 사람의 뼈를 이용해 샹들리에와 장식물을 만든 독특한 모습을 볼 수 있어요.</p>
+<p>반면 브르노의 납골당은 도시의 오랜 매장 문화와 시민들의 삶을 보여주는 장소라는 성격이 강해요.</p>
+<p>같은 사람의 뼈를 보관하는 공간이라도 각각의 역사와 만들어진 목적, 오늘날의 전시 방식은 서로 달라요.</p>
+<p>자, 이제 오늘 브르노에서 방문했던 장소들을 순서대로 떠올려 볼까요?</p>
+<p>처음에는 성 베드로와 바울 대성당에 올라갔어요.</p>
+<p>그곳에서는 시민들의 신앙과 도시를 지켜낸 역사를 만났어요.</p>
+<p>양배추 시장에서는 사람들이 무엇을 먹고, 어떻게 장사를 하고, 어떻게 생활했는지 알아봤어요.</p>
+<p>그리고 어린 모차르트가 공연했던 장소도 보았죠.</p>
+<p>구시청사에서는 삐뚤어진 첨탑과 악어, 나무 바퀴의 전설을 들었어요.</p>
+<p>자유광장에서는 힘겨운 표정으로 건물을 떠받치는 네 명의 거인과 페스트 기념탑을 만났어요.</p>
+<p>천문시계에서는 수억 원짜리 시계가 왜 시간을 읽기 어려운지 알아봤어요.</p>
+<p>성 야고보 성당에서는 수백 년 동안 엉덩이를 드러내고 있는 조각상까지 발견했어요.</p>
+<p>그리고 마지막으로 이곳에 도착했어요.</p>
+<p>앞에서 방문했던 장소들은 브르노 시민들이 살아가던 공간이에요.</p>
+<p>그리고 지금 이곳은 그 시대를 살아갔던 사람들이 영원히 잠들어 있는 공간이에요.</p>
+<p>어쩌면 이곳에 있는 사람들 가운데에는 우리가 아까 걸었던 양배추 시장에서 장을 보았던 사람도 있을 거예요.</p>
+<p>구시청사의 악어를 보고 신기해했던 사람도 있었을 거예요.</p>
+<p>성당의 종소리를 들으며 하루를 시작했던 사람도 있었겠죠.</p>
+<p>그들에게는 지금 우리가 관광 명소라고 부르는 장소들이 평범한 일상의 공간이었어요.</p>
+<p>수백 년 전의 어느 날에도 사람들은 아침에 일어나 일을 하고, 시장에서 음식을 사고, 가족과 함께 식사를 했을 거예요.</p>
+<p>때로는 돈 때문에 고민하고, 자녀 때문에 걱정하고, 친구들과 만나 웃었겠죠.</p>
+<p>그런 점에서는 지금의 우리와 크게 다르지 않았을 거예요.</p>
+<p>이곳은 그러한 평범한 사람들의 삶이 쌓여 만들어진 역사적인 공간이에요.</p>
+<p>잠시 그들을 기억하며 조용히 둘러봐 주세요.</p>
+<p>사진 촬영은 현장의 안내에 따라 진행해 주시고, 전시된 유해에는 손을 대지 말아 주세요.</p>
+<p>자, 이제 지상으로 올라갈 시간이에요.</p>
+<p>밖으로 나오면 겨울의 브르노가 다시 여러분을 맞이할 거예요.</p>
+<p>따뜻한 호텔 방과 맛있는 저녁 식사도 기다리고 있어요.</p>
+<p>오늘 프라하에서 기차를 타고 브르노에 도착한 뒤 상당히 많은 장소를 방문했어요.</p>
+<p>아마 스마트폰의 걸음 수를 확인해 보면 꽤 만족스러운 숫자가 나와 있을 거예요.</p>
+<p>다만 걸음 수가 많다고 해서 저녁 식사를 무제한으로 드셔도 된다는 과학적인 근거는 아직 부족해요.</p>
+<p>오늘만큼은 여행이라는 특별한 사유를 적용하도록 하겠습니다.</p>
+<p>체코의 맛있는 음식과 함께 편안한 저녁 시간을 보내세요.</p>
+<p>내일은 모라비아의 중심 도시 브르노를 떠나 오스트리아의 수도 빈으로 이동할 예정이에요.</p>
+<p>빈에서는 합스부르크 왕가의 화려한 궁전과 황제들의 이야기, 음악가들의 삶, 그리고 유럽 귀족들의 흥미로운 사생활까지 만나게 될 거예요.</p>
+<p>브르노에서 악어와 엉덩이를 만났다면, 빈에서는 황제와 황후가 어떤 재미있는 이야기를 들려줄지 기대해 주세요.</p>
+<p>오늘 브르노 관광은 여기까지예요.</p>
+<p>함께해 주셔서 감사합니다.</p>
+<p>맛있는 저녁 드시고, 편안한 밤 보내세요.</p>
+<p>내일 빈에서 다시 만나요!</p>
+  </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/brno-ossuary.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(Math.round(audio.duration));
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '성 야고보 지하 납골당 · 5만 명의 시간과 기억',
+        artist: '2027 유럽 가족여행 오디오 가이드 · 약 13분 39초',
+        album: '브르노 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-ossuary-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-ossuary-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
