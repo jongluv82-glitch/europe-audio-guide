@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>화약탑과 시민회관 · 중세 고딕과 아르누보의 만남 · 프라하 | 2027 유럽 가족여행 오디오 가이드</title>
+<meta name="description" content="프라하 화약탑과 시민회관 오디오 가이드. 중세 고딕과 아르누보의 만남. 화면을 꺼도 잠금화면에서 계속 재생됩니다.">
+<meta name="theme-color" content="#f4efe6">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="화약탑과 시민회관">
+<link rel="icon" type="image/png" href="images/cover-prague-powder-tower-256.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon-prague-powder-tower.png">
+<style>
+  :root {
+    --bg: #f4efe6;
+    --card: #fffdf9;
+    --ink: #26221e;
+    --muted: #7c746a;
+    --line: #e4dccf;
+    --accent: #a4492b;
+    --accent-dark: #7f3520;
+    --accent-soft: #f3e3d8;
+    --teal: #1d3f3d;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .wrap {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 20px 20px 48px;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 2px;
+  }
+  .back:active { opacity: .6; }
+  .hero {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    margin: 12px 0 22px;
+  }
+  .hero img {
+    width: 92px;
+    height: 92px;
+    border-radius: 18px;
+    object-fit: cover;
+    flex: none;
+    box-shadow: 0 6px 18px rgba(23, 48, 47, .18);
+  }
+  .eyebrow {
+    margin: 0 0 4px;
+    font-size: 12px;
+    letter-spacing: .14em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  h1 {
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -.01em;
+    font-weight: 700;
+    word-break: keep-all;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .player {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 22px 18px 20px;
+    box-shadow: 0 10px 30px rgba(38, 34, 30, .06);
+  }
+  .times {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+    margin-bottom: 6px;
+  }
+  input[type="range"].seek {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    margin: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  input[type="range"].seek::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--accent) 0%, var(--accent) var(--p, 0%), var(--line) var(--p, 0%), var(--line) 100%);
+  }
+  input[type="range"].seek::-moz-range-track {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--line);
+  }
+  input[type="range"].seek::-moz-range-progress {
+    height: 6px;
+    border-radius: 3px;
+    background: var(--accent);
+  }
+  input[type="range"].seek::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -8px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  input[type="range"].seek::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    box-shadow: 0 2px 6px rgba(38, 34, 30, .22);
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    margin: 14px 0 16px;
+  }
+  .skip {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1.1;
+  }
+  .skip svg { width: 26px; height: 26px; display: block; margin-bottom: 1px; }
+  .skip:active { transform: scale(.95); }
+  .play {
+    width: 92px;
+    height: 92px;
+    border-radius: 50%;
+    border: none;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(164, 73, 43, .38);
+    transition: transform .08s ease, background .15s ease;
+  }
+  .play:active { transform: scale(.95); }
+  .play svg { width: 40px; height: 40px; display: block; }
+  .play .icon-pause { display: none; }
+  .play.playing .icon-play { display: none; }
+  .play.playing .icon-pause { display: block; }
+  .speed-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  .speed-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-right: 4px;
+  }
+  .speed {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-variant-numeric: tabular-nums;
+  }
+  .speed.active {
+    background: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+  }
+  .note {
+    margin: 14px 2px 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-align: center;
+  }
+  .chrome-banner {
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    background: var(--accent-soft);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px 14px;
+    margin: 0 0 14px;
+  }
+  .chrome-banner.show { display: flex; }
+  .chrome-banner p {
+    flex: 1 1 170px;
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    word-break: keep-all;
+  }
+  .chrome-banner a {
+    flex: none;
+    margin-left: auto;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .chrome-banner a:active { opacity: .85; }
+  .mp3-row {
+    margin: 12px 4px 0;
+    text-align: right;
+  }
+  .mp3-row a {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 6px 2px;
+  }
+  .mp3-row a:active { opacity: .6; }
+  details.script {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+  }
+  details.script summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 18px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.script summary::-webkit-details-marker { display: none; }
+  details.script summary .chev {
+    transition: transform .18s ease;
+    color: var(--accent);
+    font-size: 13px;
+  }
+  details.script[open] summary .chev { transform: rotate(180deg); }
+  .script-body {
+    padding: 2px 18px 20px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.85;
+  }
+  .script-body p { margin: 14px 0 0; }
+  .script-body p:first-child { margin-top: 16px; }
+  footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17191a;
+      --card: #212426;
+      --ink: #ece7df;
+      --muted: #9d968c;
+      --line: #34383b;
+      --accent: #d2744f;
+      --accent-dark: #e08c6b;
+      --accent-soft: #3a2a23;
+      --teal: #7fb5ae;
+    }
+    .play { color: #1b1210; }
+    .speed.active { color: #111; }
+    .chrome-banner a { color: #1b1210; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← 가이드 목록</a>
+
+  <header class="hero">
+    <img src="images/cover-prague-powder-tower-512.png" alt="화약탑과 시민회관 · 중세 고딕과 아르누보의 만남">
+    <div>
+      <p class="eyebrow">PRAGUE · 체코</p>
+      <h1>화약탑과 시민회관 · 중세 고딕과 아르누보의 만남</h1>
+      <p class="sub">2027 유럽 가족여행 오디오 가이드 · 약 11분 56초</p>
+    </div>
+  </header>
+
+  <div id="chromeBanner" class="chrome-banner" role="note">
+    <p>화면 끄고 들으려면 Chrome에서 여세요</p>
+    <a href="intent://jongluv82-glitch.github.io/europe-audio-guide/prague-powder-tower.html#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fjongluv82-glitch.github.io%2Feurope-audio-guide%2Fprague-powder-tower.html;end">Chrome으로 열기</a>
+  </div>
+
+  <section class="player" aria-label="오디오 플레이어">
+    <div class="times">
+      <span id="cur">0:00</span>
+      <span id="dur">11:56</span>
+    </div>
+    <input id="seek" class="seek" type="range" min="0" max="715.90" step="0.1" value="0" aria-label="재생 위치">
+    <div class="controls">
+      <button id="back15" class="skip" type="button" aria-label="15초 뒤로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 17l-5-5 5-5"/><path d="M18 17l-5-5 5-5"/></svg>
+        15초
+      </button>
+      <button id="play" class="play" type="button" aria-label="재생">
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l11-6.5a1 1 0 0 0 0-1.72l-11-6.5A1 1 0 0 0 8 5.5z"/></svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4.5" height="14" rx="1.2"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.2"/></svg>
+      </button>
+      <button id="fwd15" class="skip" type="button" aria-label="15초 앞으로">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 7l5 5-5 5"/><path d="M6 7l5 5-5 5"/></svg>
+        15초
+      </button>
+    </div>
+    <div class="speed-row" role="group" aria-label="재생 속도">
+      <span class="speed-label">속도</span>
+      <button class="speed active" type="button" data-rate="1">1.0x</button>
+      <button class="speed" type="button" data-rate="1.1">1.1x</button>
+      <button class="speed" type="button" data-rate="1.25">1.25x</button>
+    </div>
+    <p class="note">화면을 꺼도 잠금화면에서 계속 재생됩니다.</p>
+  </section>
+
+  <p class="mp3-row"><a href="audio/prague-powder-tower.mp3" download="프라하_화약탑과_시민회관_오디오_가이드.mp3">📥 MP3 파일 저장</a></p>
+
+  <details class="script">
+    <summary>
+      <span>해설 원고 보기</span>
+      <span class="chev">▼</span>
+    </summary>
+    <div class="script-body">
+<p>자, 여러분! 점심은 맛있게 드셨나요?</p>
+<p>배도 든든하게 채웠으니 이제 프라하의 서로 다른 두 시대를 만나러 가볼게요.</p>
+<p>지금 여러분 앞에는 색깔이 어둡고 뾰족하게 생긴 거대한 탑이 보일 거예요.</p>
+<p>이곳은 프라하의 대표적인 역사적 건축물인 화약탑이에요.</p>
+<p>체코어로는 프라슈나 브라나라고 불러요.</p>
+<p>이름에 화약이 들어간다고 해서 지금도 안에 폭탄이 가득 들어 있는 것은 아니니까 안심하세요.</p>
+<p>여행자 보험이 어디까지 보장되는지 갑자기 확인할 필요도 없답니다.</p>
+<p>이 탑은 1475년에 건설이 시작되었어요.</p>
+<p>우리나라에서는 조선의 성종이 나라를 다스리던 시절이에요.</p>
+<p>한쪽에서는 조선의 학자들이 나라의 법과 문화를 정비하고 있었고, 지구 반대편에서는 프라하 사람들이 이렇게 멋진 성문을 만들고 있었던 거예요.</p>
+<p>그런데 왜 중세 도시에는 이런 거대한 성문이 필요했을까요?</p>
+<p>옛날의 도시들은 외부의 위험으로부터 사람들을 보호하기 위해 높은 성벽을 만들었어요.</p>
+<p>성벽이 도시 전체를 둘러싸고 있었으니, 사람과 물건이 드나들 수 있도록 출입구도 필요했겠죠.</p>
+<p>그 출입구가 바로 성문이에요.</p>
+<p>우리나라의 숭례문이나 흥인지문과 비슷한 역할을 했다고 생각하면 이해하기 쉬워요.</p>
+<p>성문에서는 도시를 드나드는 사람과 물건을 관리했어요.</p>
+<p>경비병들이 근무하기도 하고, 상황에 따라 출입을 통제하거나 세금을 관리하는 장소가 되기도 했죠.</p>
+<p>오늘날로 치면 출입국 심사대와 경비실, 도시의 현관문을 합쳐 놓은 셈이에요.</p>
+<p>다만 중세 시대에는 자동으로 열리는 유리문도 없었고, 얼굴 인식 시스템도 없었어요.</p>
+<p>문지기 아저씨가 사람을 직접 살펴봐야 했죠.</p>
+<p>여러분이 중세 프라하에 여행을 왔다고 상상해 보세요.</p>
+<p>커다란 가방을 들고 성문에 도착하자 경비병이 묻습니다.</p>
+<p>어디에서 왔습니까?</p>
+<p>대한민국에서 왔습니다!</p>
+<p>대한민국이 어디입니까?</p>
+<p>비행기를 타고 열세 시간 정도 오면 됩니다!</p>
+<p>비행기가 무엇입니까?</p>
+<p>음, 아무래도 설명이 끝나기 전에 여행 일정이 모두 지나가겠네요.</p>
+<p>중세 시대의 성문은 단순한 출입구만은 아니었어요.</p>
+<p>도시의 경제력과 권위를 보여주는 상징이기도 했답니다.</p>
+<p>여러분이 다른 나라에서 온 중요한 손님이라면 도시로 들어가는 순간 가장 먼저 무엇을 보게 될까요?</p>
+<p>바로 성문이지요.</p>
+<p>성문이 높고 웅장하면 이 도시가 상당히 부유하고 강력한 곳이라는 첫인상을 줄 수 있었어요.</p>
+<p>그래서 프라하 사람들은 화약탑을 아름답게 장식했어요.</p>
+<p>지금 건물의 위쪽을 자세히 살펴보면 여러 인물의 조각과 복잡한 장식, 뾰족한 지붕을 볼 수 있을 거예요.</p>
+<p>이런 건축 양식을 고딕 양식이라고 해요.</p>
+<p>고딕 건축의 특징은 하늘을 향해 높이 솟아오르는 듯한 모습이에요.</p>
+<p>뾰족한 아치와 높은 탑, 정교한 조각 장식 등을 많이 사용했어요.</p>
+<p>건축물을 올려다보면 사람들이 하늘에 조금이라도 더 가까이 다가가고 싶었던 것 같은 느낌이 들지 않나요?</p>
+<p>물론 사진을 찍을 때는 목을 상당히 많이 뒤로 젖혀야 한다는 단점이 있어요.</p>
+<p>중세 건축가들은 수백 년 뒤 관광객들이 스마트폰으로 사진을 찍으면서 목이 아플 것까지는 생각하지 못했던 모양이에요.</p>
+<p>그렇다면 왜 이름이 화약탑일까요?</p>
+<p>원래부터 화약을 보관하기 위해 만든 건물은 아니었어요.</p>
+<p>나중에 이곳이 화약을 보관하는 장소로 사용되면서 지금의 이름이 붙게 되었답니다.</p>
+<p>일반 창고도 아니고, 이렇게 멋진 건물을 화약 창고로 사용했다니 조금 놀랍죠?</p>
+<p>아마 오늘날 문화재 관리 담당자가 그 이야기를 들으면 깜짝 놀라며 소화기부터 찾을 것 같아요.</p>
+<p>화약탑은 체코 왕실의 중요한 행사와도 관련이 있어요.</p>
+<p>이곳은 왕의 길이라고 불리는 역사적인 경로의 출발점이에요.</p>
+<p>왕의 대관식은 새로운 왕이 공식적으로 왕위에 오르는 아주 중요한 행사였어요.</p>
+<p>왕과 수행원들은 화려한 행렬을 이루어 프라하 시내를 지나 프라하성으로 향했답니다.</p>
+<p>어제 우리가 방문했던 구시가지 광장과 카를교도 왕의 길과 연결되어 있어요.</p>
+<p>그 당시의 모습을 한번 상상해 볼까요?</p>
+<p>왕이 화려한 옷을 입고 등장합니다.</p>
+<p>귀족과 수행원들이 뒤를 따르고, 거리에는 사람들이 가득 모여 있어요.</p>
+<p>종소리가 울리고, 사람들은 새로운 왕의 모습을 보기 위해 기다리고 있죠.</p>
+<p>오늘날로 치면 대통령 취임식과 대규모 축제, 도시의 퍼레이드를 합친 것처럼 매우 중요한 행사였을 거예요.</p>
+<p>하지만 왕이 된다는 것이 마냥 즐거운 일만은 아니었어요.</p>
+<p>전쟁과 외교, 세금과 정치 문제를 모두 책임져야 했고, 귀족들의 권력 다툼도 상대해야 했으니까요.</p>
+<p>왕관이 멋져 보여도 그 왕관과 함께 따라오는 업무량은 상당했을 거예요.</p>
+<p>왕이 되면 평생 휴가를 즐길 수 있을 것 같지만, 정작 마음 편하게 휴가를 가기가 가장 어려운 직업 중 하나였겠네요.</p>
+<p>자, 이제 화약탑 바로 옆을 바라보세요.</p>
+<p>이번에는 분위기가 완전히 다른 건물이 보일 거예요.</p>
+<p>검고 뾰족한 화약탑과 달리 곡선이 많고, 밝은 색과 화려한 장식이 눈에 띄는 건물이죠.</p>
+<p>이곳이 프라하 시민회관이에요.</p>
+<p>체코어로는 오베츠니 둠이라고 해요.</p>
+<p>화약탑이 중세 시대 왕들의 이야기를 담고 있다면 시민회관은 시민들과 새로운 국가의 이야기를 담고 있어요.</p>
+<p>이 건물은 1905년부터 1912년까지 건설되었어요.</p>
+<p>자그마치 430년 정도의 시간 차이가 있는 두 건물이 바로 옆에 서 있는 거예요.</p>
+<p>이렇게 건물 두 채만 둘러봐도 수백 년을 시간 여행할 수 있답니다.</p>
+<p>그런데 시민회관이 있는 자리는 원래 보헤미아 왕들이 사용했던 왕실 거처가 있던 곳이에요.</p>
+<p>왕족이 사용했던 장소에 훗날 시민들을 위한 문화 공간이 만들어진 것이죠.</p>
+<p>이 변화만 보더라도 사회의 중심이 왕실에서 시민으로 옮겨가는 모습을 느낄 수 있어요.</p>
+<p>시민회관의 건축 양식은 아르누보라고 불러요.</p>
+<p>프랑스어에서 나온 말로 새로운 예술이라는 뜻이에요.</p>
+<p>19세기 말부터 20세기 초에 유럽에서 유행했던 예술 양식이랍니다.</p>
+<p>이 양식은 꽃과 식물, 자연스러운 곡선, 아름다운 여성의 모습 같은 장식을 즐겨 사용했어요.</p>
+<p>화약탑이 갑옷을 입은 중세 기사처럼 보인다면 시민회관은 화려한 옷을 입고 무도회에 참석한 귀족처럼 보인다고 할 수 있겠네요.</p>
+<p>건물의 정면과 창문 주변을 살펴보세요.</p>
+<p>그냥 네모난 창문을 만들고 끝내도 될 텐데 이 건물은 작은 부분에도 온갖 장식을 넣었어요.</p>
+<p>문 하나, 손잡이 하나, 조명 하나까지 예술 작품처럼 만들던 시대였거든요.</p>
+<p>건축비를 계산하던 사람은 상당히 머리가 아팠을 것 같아요.</p>
+<p>이 장식은 꼭 필요합니까?</p>
+<p>네, 예술이니까요.</p>
+<p>저 꽃무늬는 빼면 안 됩니까?</p>
+<p>안 됩니다. 그것도 예술이니까요.</p>
+<p>그렇다면 예산은 어떻게 합니까?</p>
+<p>음, 그건 예술가에게 묻지 마세요.</p>
+<p>물론 실제 당시의 대화가 아니라 상상한 이야기랍니다.</p>
+<p>시민회관의 장식에는 체코 출신의 유명한 예술가 알폰스 무하도 참여했어요.</p>
+<p>무하는 아름다운 여성의 모습과 꽃무늬, 우아한 곡선을 사용한 그림과 포스터로 세계적으로 유명해요.</p>
+<p>오늘날에도 그의 작품은 달력이나 엽서, 각종 디자인 상품으로 많이 만나볼 수 있답니다.</p>
+<p>무하는 시민회관 내부의 시장실 장식에도 참여했어요.</p>
+<p>그림과 장식에 체코의 역사와 민족적 자부심을 표현했죠.</p>
+<p>그런데 이 건물은 겉모습만 화려했던 것이 아니에요.</p>
+<p>건설 당시 기준으로 첨단 기술이 상당히 많이 적용되었어요.</p>
+<p>전기식과 유압식 승강기, 공기 조절 시설, 중앙집중식 진공청소 시설, 전화 교환 설비, 냉장 시설 등 당시로서는 혁신적인 설비들이 설치되어 있었어요.</p>
+<p>백 년 전 건물에 중앙집중식 청소시설과 냉장 설비라니 상당히 대단하죠?</p>
+<p>우리는 지금도 집에서 진공청소기를 어디에 뒀는지 찾다가 청소를 포기하는 경우가 있는데, 이곳은 백 년 전부터 건물 전체의 청소를 체계적으로 생각하고 있었던 거예요.</p>
+<p>화려한 예술과 당시의 첨단 공학 기술이 한 건물 안에서 만났다는 것이 시민회관의 또 다른 매력이에요.</p>
+<p>시민회관 내부에는 체코의 유명한 작곡가 베드르지흐 스메타나의 이름을 딴 스메타나 홀이 있어요.</p>
+<p>이곳에서는 지금도 클래식 음악 공연이 열려요.</p>
+<p>스메타나를 대표하는 작품 중 하나는 프라하를 흐르는 블타바강을 음악으로 표현한 곡이에요.</p>
+<p>스마트폰으로 언제든 음악을 들을 수 있는 지금과 달리 예전에는 아름다운 음악을 듣기 위해 사람들이 직접 공연장을 찾아가야 했어요.</p>
+<p>옷을 차려입고 공연장에 들어가 수많은 악기가 만들어 내는 음악을 함께 듣는 것이 특별한 문화생활이었겠죠.</p>
+<p>그리고 시민회관은 음악과 예술뿐만 아니라 체코의 정치 역사에서도 아주 중요한 장소예요.</p>
+<p>1918년 10월 28일, 체코슬로바키아의 독립과 관련한 중요한 결정이 이 건물에서 이루어졌어요.</p>
+<p>오랫동안 합스부르크 왕가의 지배를 받았던 사람들이 자신들의 국가를 만들어 가는 역사적인 순간이었어요.</p>
+<p>오전 바츨라프 광장에서 들었던 독립의 이야기가 바로 이 건물과 연결되는 거예요.</p>
+<p>아침에는 바츨라프 광장에서 독립의 목소리를 만났고, 지금은 독립 국가의 출발을 결정하는 데 중요한 역할을 했던 건물을 바라보고 있는 셈이죠.</p>
+<p>프라하의 역사는 이렇게 서로 다른 장소들이 하나의 이야기로 연결되어 있답니다.</p>
+<p>자, 이제 화약탑과 시민회관을 동시에 바라보세요.</p>
+<p>한쪽에는 왕의 권위를 보여주는 중세 시대의 탑이 있어요.</p>
+<p>다른 한쪽에는 시민의 문화와 자유, 새로운 시대의 희망을 보여주는 건물이 있어요.</p>
+<p>서로 수백 년의 차이가 있지만 지금은 나란히 서서 프라하의 역사를 들려주고 있죠.</p>
+<p>두 건물을 한 화면에 담아 사진을 찍어보세요.</p>
+<p>사진 한 장 안에 중세와 근대, 왕과 시민, 고딕과 아르누보가 모두 들어가는 특별한 장면이 될 거예요.</p>
+<p>그리고 이제 오늘의 역사 관광은 거의 마무리되었어요.</p>
+<p>다음 목적지는 바로 근처의 팔라디움 쇼핑몰이에요.</p>
+<p>방금 전까지 왕실과 시민들의 역사, 건축과 독립에 대해 이야기했다면 이제는 완전히 다른 주제를 만나게 됩니다.</p>
+<p>바로 소비와 경제 활동이에요.</p>
+<p>물론 아주 실전적인 경제 활동이죠.</p>
+<p>여기서 가장 중요한 역사적 유물은 여러분의 지갑이고, 가장 주의해야 할 사건은 충동구매입니다.</p>
+<p>따뜻한 실내에서 마음껏 구경하고 맛있는 음료도 마시면서 여유로운 시간을 보내세요.</p>
+<p>저녁에는 중세 시대의 특별한 만찬이 기다리고 있답니다.</p>
+<p>왕의 시대를 구경했으니 이제는 그 시대 사람들의 식탁으로 시간 여행을 떠나 볼 차례예요!</p>
+  </div>
+  </details>
+
+  <footer>2027 유럽 가족여행 오디오 가이드</footer>
+</div>
+
+<audio id="audio" src="audio/prague-powder-tower.mp3" preload="auto" playsinline></audio>
+
+<script>
+(function () {
+  // Android 삼성 인터넷·인앱 브라우저에서만 'Chrome으로 열기' 배너 표시 (순정 Chrome·iOS·PC는 숨김)
+  var ua = navigator.userAgent || '';
+  var isAndroid = /Android/i.test(ua);
+  var notStockChrome = /(SamsungBrowser|KAKAOTALK|NAVER|DaumApps|Instagram|FBAN|FBAV|Line\/|Whale|EdgA|OPR|\bwv\b)/i.test(ua);
+  var isStockChrome = /Chrome\/\d/.test(ua) && !notStockChrome;
+  if (isAndroid && !isStockChrome) {
+    var banner = document.getElementById('chromeBanner');
+    if (banner) banner.classList.add('show');
+  }
+})();
+
+(function () {
+  var audio = document.getElementById('audio');
+  var playBtn = document.getElementById('play');
+  var backBtn = document.getElementById('back15');
+  var fwdBtn = document.getElementById('fwd15');
+  var seek = document.getElementById('seek');
+  var curEl = document.getElementById('cur');
+  var durEl = document.getElementById('dur');
+  var speedBtns = Array.prototype.slice.call(document.querySelectorAll('.speed'));
+  var SEEK_STEP = 15;
+  var dragging = false;
+
+  function fmt(t) {
+    if (!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t);
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    return m + ':' + (r < 10 ? '0' : '') + r;
+  }
+
+  function paintSeek() {
+    var max = parseFloat(seek.max) || 0;
+    var v = parseFloat(seek.value) || 0;
+    var p = max > 0 ? Math.min(100, (v / max) * 100) : 0;
+    seek.style.setProperty('--p', p + '%');
+  }
+
+  function syncDuration() {
+    if (isFinite(audio.duration) && audio.duration > 0) {
+      seek.max = audio.duration;
+      durEl.textContent = fmt(Math.round(audio.duration)).padStart(5, '0');
+    }
+  }
+
+  function syncTime() {
+    if (!dragging) {
+      seek.value = audio.currentTime;
+      curEl.textContent = fmt(audio.currentTime);
+    }
+    paintSeek();
+  }
+
+  function seekTo(t) {
+    var d = isFinite(audio.duration) && audio.duration > 0 ? audio.duration : t;
+    t = Math.max(0, Math.min(t, d));
+    audio.currentTime = t;
+    seek.value = t;
+    curEl.textContent = fmt(t);
+    paintSeek();
+    updatePositionState();
+  }
+
+  function seekBy(delta) {
+    seekTo(audio.currentTime + delta);
+  }
+
+  function updatePositionState() {
+    if ('mediaSession' in navigator && 'setPositionState' in navigator.mediaSession) {
+      if (isFinite(audio.duration) && audio.duration > 0) {
+        try {
+          navigator.mediaSession.setPositionState({
+            duration: audio.duration,
+            playbackRate: audio.playbackRate,
+            position: Math.min(audio.currentTime, audio.duration)
+          });
+        } catch (e) {}
+      }
+    }
+  }
+
+  function setPlayingUI(playing) {
+    playBtn.classList.toggle('playing', playing);
+    playBtn.setAttribute('aria-label', playing ? '일시정지' : '재생');
+    if ('mediaSession' in navigator) {
+      navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
+    }
+  }
+
+  function togglePlay() {
+    if (audio.paused || audio.ended) {
+      var p = audio.play();
+      if (p && p.catch) {
+        p.catch(function () { setPlayingUI(false); });
+      }
+    } else {
+      audio.pause();
+    }
+  }
+
+  playBtn.addEventListener('click', togglePlay);
+  backBtn.addEventListener('click', function () { seekBy(-SEEK_STEP); });
+  fwdBtn.addEventListener('click', function () { seekBy(SEEK_STEP); });
+
+  seek.addEventListener('input', function () {
+    dragging = true;
+    curEl.textContent = fmt(parseFloat(seek.value));
+    paintSeek();
+  });
+  seek.addEventListener('change', function () {
+    dragging = false;
+    seekTo(parseFloat(seek.value));
+  });
+  seek.addEventListener('pointerup', function () { dragging = false; });
+  seek.addEventListener('touchend', function () { dragging = false; });
+
+  speedBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var rate = parseFloat(btn.getAttribute('data-rate'));
+      audio.playbackRate = rate;
+      speedBtns.forEach(function (b) { b.classList.toggle('active', b === btn); });
+      updatePositionState();
+    });
+  });
+
+  audio.addEventListener('loadedmetadata', function () {
+    syncDuration();
+    syncTime();
+  });
+  audio.addEventListener('durationchange', syncDuration);
+  audio.addEventListener('timeupdate', syncTime);
+  audio.addEventListener('play', function () { setPlayingUI(true); });
+  audio.addEventListener('playing', function () { setPlayingUI(true); });
+  audio.addEventListener('pause', function () { setPlayingUI(false); });
+  audio.addEventListener('ended', function () { setPlayingUI(false); syncTime(); });
+
+  // Lock screen / notification / headset controls
+  if ('mediaSession' in navigator) {
+    try {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: '화약탑과 시민회관 · 중세 고딕과 아르누보의 만남',
+        artist: '2027 유럽 가족여행 오디오 가이드 · 약 11분 56초',
+        album: '프라하 오디오 가이드',
+        artwork: [
+          { src: 'images/cover-prague-powder-tower-256.png', sizes: '256x256', type: 'image/png' },
+          { src: 'images/cover-prague-powder-tower-512.png', sizes: '512x512', type: 'image/png' }
+        ]
+      });
+      navigator.mediaSession.setActionHandler('play', function () {
+        var p = audio.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+      navigator.mediaSession.setActionHandler('pause', function () { audio.pause(); });
+      navigator.mediaSession.setActionHandler('seekbackward', function (details) {
+        seekBy(-((details && details.seekOffset) || SEEK_STEP));
+      });
+      navigator.mediaSession.setActionHandler('seekforward', function (details) {
+        seekBy((details && details.seekOffset) || SEEK_STEP);
+      });
+      navigator.mediaSession.setActionHandler('seekto', function (details) {
+        if (details && typeof details.seekTime === 'number') {
+          if (details.fastSeek && 'fastSeek' in audio) {
+            audio.fastSeek(details.seekTime);
+          } else {
+            seekTo(details.seekTime);
+          }
+          if (details.playbackRate) audio.playbackRate = details.playbackRate;
+          if (details.seekTime !== undefined && audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) p.catch(function () {});
+          }
+        }
+      });
+      navigator.mediaSession.setActionHandler('stop', function () {
+        audio.pause();
+        seekTo(0);
+      });
+    } catch (e) {}
+  }
+
+  syncDuration();
+  syncTime();
+})();
+</script>
+</body>
+</html>
